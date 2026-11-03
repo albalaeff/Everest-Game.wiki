@@ -45,4 +45,15 @@ You can try the controls in the [latest build](https://albalaeff.github.io/Evere
 
 That's about 6 hours without training, and training adds another 0.5–1 hour. The game saves only in camps, so a decision on the route can't be replayed.
 
+## The game's scale
+
+One ratio, 1:12, sets both the mountain's clock and the route ([#116](https://github.com/albalaeff/Everest-Game/issues/116)):
+
+- **The clock.** An hour on the mountain passes in five minutes of play, on every section, and every player in co-op shares it. Nights, rest days and waits for a window are skipped from camp.
+- **The route.** Each section is drawn at a twelfth of its real length and height, so its steepness is real. The climber, the ladders, the crevasses and the seracs are life-size.
+- **The walk.** The climber walks at real speed, so a section takes its real hours on the mountain's clock.
+- **The altimeter** reads the section's real altitude at the point reached, plus the drawn ground's own ups and downs at life size: a 10 m fall into a crevasse reads 10 m, not 120.
+
+The ratio is fitted to the longest summit day in the knowledge base: 12 hours from the South Col to the summit, in the queue of 20 May 2026, plays in an hour, within the 60–90 minutes the push is given. The clock and the altimeter don't show yet: they reach the screen with the on-screen gauges ([#25](https://github.com/albalaeff/Everest-Game/issues/25)).
+
 Source: [spec.md → Gameplay](https://github.com/albalaeff/Everest-Game/blob/develop/spec.md#gameplay).

@@ -41,6 +41,14 @@ Each of Claude's milestone comments (the plan, the PR, CI's result, the closing)
 
 `scripts/agent_manager.py` watches GitHub every two minutes and starts one agent per issue that needs doing, at most three at a time, each in its own git worktree. It merges a PR whose CI is green by itself. An issue blocked by `after:<n>` waits; one held for a person waits for their answer.
 
+## The wiki
+
+The agent manager keeps this wiki up to date with `develop` ([#126](https://github.com/albalaeff/Everest-Game/issues/126)).
+
+- **When.** Every 6 hours its watcher looks for PRs merged into `develop` since the wiki was last brought up to date, chores and releases aside. One run covers all of them.
+- **How.** An agent reads those PRs and their issues' closing comments, and updates the pages they touch, the "where it stands" dates and the [Changelog](Changelog). The manager commits the pages and pushes them straight to the wiki, with no review: the wiki's history undoes any edit.
+- **Where it starts.** Each commit names the last `develop` commit it covers, in a `Develop: <sha>` trailer, and the next run starts from there. A person's own edit to the wiki is kept, and moves nothing.
+
 ## Read more
 
 - [CLAUDE.md](https://github.com/albalaeff/Everest-Game/blob/develop/CLAUDE.md): the rules every session and agent follows.

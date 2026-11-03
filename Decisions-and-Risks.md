@@ -28,7 +28,7 @@ The live list is the board's [Decisions](https://github.com/users/albalaeff/proj
 | Risk | Why it's dangerous | What we do |
 | --- | --- | --- |
 | False confidence in players | Someone decides they're ready for Everest after playing | A disclaimer; the focus on decisions rather than physical technique |
-| An error in the medical content | Wrong advice can cause harm in reality | Official guidelines only, no medicine doses, a beta until a doctor reviews it |
+| An error in the medical content | Wrong advice can cause harm in reality | Official guidelines only; no medicine doses, which CI refuses; a beta until a doctor reviews it |
 | Conflicting data | Altitudes, prices and death counts differ between sources | Ranges and check dates in the knowledge base |
 | Amount of work | 5–10 hours of detailed content is a lot | The summit push as a vertical slice first, everything else after |
 | Sensitivity of real tragedies | Relatives of the dead may find the game disrespectful | A fictional hero in a real situation; facts and sources only |

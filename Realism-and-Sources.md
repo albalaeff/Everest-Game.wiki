@@ -10,7 +10,7 @@ Every number, mechanic and piece of advice in the game comes from an open source
   - Science: the BMJ study of mortality on Everest (2008).
   - Accidents: expedition reports, Explorersweb, Outside, The Himalayan Times.
 - **A disclaimer** at the start and in training: the game trains knowledge and decisions, and replaces no course, instructor or doctor.
-- **Medicines without doses.** The game explains why doctors use a medicine but never gives an amount: a doctor prescribes those. In the simulation a medicine is an action in the first-aid kit, not an instruction.
+- **Medicines without doses.** The game explains why doctors use a medicine but never gives an amount: a doctor prescribes those. In the simulation a medicine is an action in the first-aid kit, not an instruction: each expedition carries a counted supply, in game units (days or courses, never milligrams), that the player manages.
 - **Honest uncertainty.** Where sources disagree (camp altitudes, death counts, tour prices), the game shows a range, not one "exact" number.
 - **Expert review before the public release.** Until a guide and a doctor have reviewed the facts and scenarios, the game is published only as a beta marked "not reviewed by an expert". Who reviews, and when, is the author's open decision ([#8](https://github.com/albalaeff/Everest-Game/issues/8)).
 
@@ -19,9 +19,9 @@ Every number, mechanic and piece of advice in the game comes from an open source
 The records are JSON files in [`content/facts/`](https://github.com/albalaeff/Everest-Game/tree/develop/content/facts), one per area. CI checks every record: one without a source or a check date can't be merged.
 
 - **A fact** is what the sources say. It has one version when they agree, or one per source when they don't. Each version has a value or a range with a unit, the source's title and link, and the day someone checked it.
-- **A coefficient** is a number the model is tuned with that no source states, such as a fatigue rate. It names the facts it was fitted to.
+- **A coefficient** is a number the model is tuned with that no source states, such as a fatigue rate. It names the facts it was fitted to: the game's scale, 1:12, is fitted to the 12 hours some climbers took from the South Col to the summit on 20 May 2026.
 - **Status:** each record is `source only` until an expert reviews it, then `expert-reviewed`. The game tells the player which.
-- **What never goes in:** a dose, a number no source or fit supports (that becomes a question for an expert), anything about the real dead beyond facts and a source.
+- **What never goes in:** a dose (CI refuses a number in mg, µg, g, mL or IU, alone or per something, as in mg/kg), a number no source or fit supports (that becomes a question for an expert), anything about the real dead beyond facts and a source.
 
 On 3 November 2026 the base holds 154 records, 130 of them on medicine. Every medicine record cites the [Medical library](Medical-Library), and CI checks that too. The areas being filled now:
 

@@ -43,7 +43,10 @@ Everything medical in the game rests on eleven open sources, each read in full o
   - Descend: 300 m eases AMS; severe illness needs 500–1,000 m, HAPE 1,000 m. The sick climber is carried, carries nothing and never goes alone.
   - Oxygen, aiming at a saturation above 90%.
   - The hyperbaric bag: worth 1,500–2,500 m of descent, for 60–120 minutes. Most climbers relapse within 12 hours, and above 7,000 m it's too hard to pump.
-  - Medicines, as actions without doses.
+  - Medicines, as actions without doses, from a counted kit: each expedition carries a supply in days or courses, never milligrams, and the player manages it.
+    - Acetazolamide speeds up acclimatization, to prevent and treat AMS.
+    - Dexamethasone treats AMS and HACE but doesn't acclimatize: a climber on it goes no higher until the symptoms stay away without it.
+    - Nifedipine prevents HAPE in climbers who have had it, and treats it when descent is impossible or delayed and there's neither oxygen nor a hyperbaric bag.
 - **The kit:** medical bags have been measured from −40 to +80 °C. A frozen ampoule is suspect; dexamethasone survives cold and heat; nifedipine capsules break down above 30 °C.
 - **The traps training teaches:**
   - Dexamethasone hides the symptoms and dulls the sense of risk. In 2012, at least two thirds of the Everest climbers surveyed had been prescribed summit-day drugs.

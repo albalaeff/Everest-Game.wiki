@@ -20,6 +20,7 @@
 - [Decisions and risks](Decisions-and-Risks)
 - [Technical architecture](Technical-Architecture)
 - [How we work](How-We-Work)
+- [Changelog](Changelog)
 
 **Links**
 - [Latest build](https://albalaeff.github.io/Everest-Game/)

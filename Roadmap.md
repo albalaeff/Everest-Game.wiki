@@ -22,14 +22,16 @@ A decision sits one iteration before the work that needs its answer ([Decisions 
 ## Where things stand (3 November 2026)
 
 - **Done:**
-  - the knowledge base's format;
+  - the knowledge base's format, its altitude medicine, the medical library and the questions for an expert;
   - the game's TypeScript project with its CI and preview;
-  - the simulation core;
+  - the simulation core, and the game's scale: one ratio, 1:12, for the mountain's clock and the route;
   - the input layer;
   - slope physics;
   - fixed ropes, cowstails, the jumar and ladders;
+  - rendering: the slope in layers, the camera on the climber;
+  - the disclaimer and the beta mark;
   - the Cloudflare account for the room server.
-- **In progress:** the first knowledge-base records (medicine, the route, oxygen and weather), rendering, and the disclaimer.
+- **In progress:** the knowledge base's other records: the route, oxygen and weather, tours and prices, the accident chronicle.
 - **Next in this iteration:**
   - the body model, oxygen, objective hazards and the on-screen gauges;
   - the room server;

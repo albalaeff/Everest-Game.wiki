@@ -4,7 +4,7 @@ A free 2D game for the browser, on a PC and on a phone. You climb Everest by the
 
 > **The game trains knowledge and decisions.** It doesn't replace a mountaineering course, an instructor or a doctor. Until a mountain guide and a doctor have reviewed it, it is marked "not reviewed by an expert".
 
-**Where it stands (3 November 2026):** iteration 1 of 8, the knowledge base and the Icefall prototype. Built so far: the simulation core, the controls for keys, mouse, touch and gamepad, the slope physics, and fixed ropes, cowstails, the jumar and ladders. You can open the [latest build](https://albalaeff.github.io/Everest-Game/) on a PC or a phone, and follow the progress on the [project board](https://github.com/users/albalaeff/projects/2).
+**Where it stands (3 November 2026):** iteration 1 of 8, the knowledge base and the Icefall prototype. Built so far: the simulation core, with the game's scale (an hour on the mountain in five minutes of play); the controls for keys, mouse, touch and gamepad; the slope physics, with fixed ropes, cowstails, the jumar and ladders; the slope drawn in layers; the disclaimer; and the knowledge base's altitude medicine, behind a medical library of eleven sources. You can open the [latest build](https://albalaeff.github.io/Everest-Game/) on a PC or a phone, and follow the progress on the [project board](https://github.com/users/albalaeff/projects/2).
 
 ## The game
 
@@ -31,7 +31,8 @@ A free 2D game for the browser, on a PC and on a phone. You climb Everest by the
 | [Roadmap](Roadmap) | Nine milestones in eight two-week iterations |
 | [Decisions and risks](Decisions-and-Risks) | Open questions for the author, and what could go wrong |
 | [Technical architecture](Technical-Architecture) | The modules, what's built, how to run it |
-| [How we work](How-We-Work) | Issues, labels, Claude's agents, pull requests, done |
+| [How we work](How-We-Work) | Issues, labels, Claude's agents, pull requests, done, and how this wiki keeps up |
+| [Changelog](Changelog) | What each merged pull request changed, newest first |
 
 ## Links
 
