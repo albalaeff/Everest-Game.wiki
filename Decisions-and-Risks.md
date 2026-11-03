@@ -1,0 +1,39 @@
+# Decisions and risks
+
+Eight questions about the game wait for the author's answer. Each is an issue with the label `question`. To answer one, write the answer on the issue and take its `postponed` label off; Claude then writes it into spec.md. Each question is needed by the iteration shown, before the work that depends on it.
+
+## Open questions
+
+| Question | Issue | Needed by | State |
+| --- | --- | --- | --- |
+| Which experts review the game (an IFMGA mountain guide for technique, a mountain medicine doctor for physiology?), and how to find them | [#8](https://github.com/albalaeff/Everest-Game/issues/8) | Iteration 7, the open beta | Deferred by the author, "maybe at the end of the project" |
+| On death: does the expedition end at once, or back to the last camp? | [#32](https://github.com/albalaeff/Everest-Game/issues/32) | Iteration 1 | Open |
+| How many other expeditions and climbers are on the mountain at once (realism against browser performance)? | [#33](https://github.com/albalaeff/Everest-Game/issues/33) | Iteration 1 | Open |
+| In co-op, who leads the group: a player or an NPC guide? | [#34](https://github.com/albalaeff/Everest-Game/issues/34) | Iteration 1 | Open |
+| Is the tour chosen freely, or does the player save up for an expensive one? | [#49](https://github.com/albalaeff/Everest-Game/issues/49) | Iteration 2 | Open |
+| A story and a permanent character, or each expedition on its own? | [#50](https://github.com/albalaeff/Everest-Game/issues/50) | Iteration 2 | Open |
+| Starting on a PC and carrying on on a phone: an account or a transfer code? | [#77](https://github.com/albalaeff/Everest-Game/issues/77) | Iteration 4 | Open |
+| App Store and Google Play through Capacitor: needed, and when? | [#91](https://github.com/albalaeff/Everest-Game/issues/91) | Iteration 6 | Open |
+
+The live list is the board's [Decisions](https://github.com/users/albalaeff/projects/2/views/12) view.
+
+## Decided so far
+
+- **Phone and PC are one game.** A web game for every device, installable on a phone as a PWA; phones and PCs share rooms. A store app wrapping the same code may come later ([Phone and PC](Phone-and-PC)).
+- **The room server runs on Cloudflare** Workers and Durable Objects, on the author's free account. WebRTC is the fallback ([Co-op](Co-op)).
+- **Development starts with the riskiest part**: the Icefall prototype, then the summit push, then the whole route ([Roadmap](Roadmap)).
+
+## Risks
+
+| Risk | Why it's dangerous | What we do |
+| --- | --- | --- |
+| False confidence in players | Someone decides they're ready for Everest after playing | A disclaimer; the focus on decisions rather than physical technique |
+| An error in the medical content | Wrong advice can cause harm in reality | Official guidelines only, no medicine doses, a beta until a doctor reviews it |
+| Conflicting data | Altitudes, prices and death counts differ between sources | Ranges and check dates in the knowledge base |
+| Amount of work | 5–10 hours of detailed content is a lot | The summit push as a vertical slice first, everything else after |
+| Sensitivity of real tragedies | Relatives of the dead may find the game disrespectful | A fictional hero in a real situation; facts and sources only |
+| Performance with crowds | Hundreds of agents can slow the browser | Distant groups simulated simply, in detail only near the player |
+| Disconnections in co-op | A player drops out mid-route and the expedition breaks for everyone | The simulation runs on the server; rejoining with the same code; an AI takes an abandoned climber to the nearest camp |
+| The phone as a second-class platform | A weak phone slows down, small buttons make re-clipping fiddly, phone players fall behind | The phone from the first prototype; a quality setting; touch controls checked on real phones; nothing depends on reaction speed |
+
+Source: [spec.md → Open questions and risks](https://github.com/albalaeff/Everest-Game/blob/develop/spec.md#open-questions-and-risks).

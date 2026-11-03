@@ -1,0 +1,37 @@
+# Co-op
+
+Two to four friends climb together online. The Sherpas and the other expeditions around them stay NPCs. The slow pace of climbing makes this easier than in a shooter: nothing needs instant reactions. Co-op is built in from the first prototype, because adding it to a finished single-player game costs far more.
+
+## How it works
+
+- **By code, with friends.** One player creates an expedition and sends friends a code or a link. There's no matchmaking with strangers, so no moderation is needed.
+- **Phones and PCs together.** It's the same game and the same server, which checks that every player has the same version ([Phone and PC](Phone-and-PC)).
+- **The server runs the expedition.** One expedition is one Cloudflare Durable Object, which keeps its state and sends updates to the players. Players send their actions, and the server works out bodies, weather and time with the same simulation as the single-player game. So the expedition doesn't break when the room's creator closes their tab.
+- **Free for small groups.** Durable Objects have been on Cloudflare's free Workers plan since April 2025 ([Tech Insider](https://tech-insider.org/cloudflare-durable-objects-multiplayer-game-server-2026/)), with a free limit of 100,000 requests a day ([Cloudflare](https://www.cloudflare.com/developer-platform/products/durable-objects/)).
+- **The fallback:** a direct browser-to-browser connection over WebRTC (PeerJS). It's free too, but players behind some routers need a relay server, and the expedition ends when its creator leaves ([PeerJS](https://peerjs.com/docs)).
+- **Talking:** text chat and the in-game radio. For voice, players use Discord or any other service.
+
+## Situations
+
+| Situation | How it works in co-op |
+| --- | --- |
+| Time | Days in camp are skipped only when every player is safe and has pressed "Ready". On the route, time runs the same for everyone |
+| Pace | Everyone walks at their own speed. The group stretches out, and someone has to decide whether to wait for the slowest |
+| Radio | Communication is imperfect: interference, dying batteries, a radio left behind in the tent |
+| Roles | One player can be the leader and the others clients; NPC Sherpas are assigned to players |
+| Turnaround | The player descends to camp and becomes the coordinator: weather forecast, contact with Base Camp, calling for help |
+| Death | The player watches until the expedition ends; the debrief shows which decisions led to it |
+| Disconnection | An AI takes the climber to the nearest camp, and the player can rejoin with the same code |
+| Saves | The server saves the expedition in camps; the same group can carry on later |
+
+## What co-op adds to training
+
+The hardest decisions on the mountain are made as a group: turning around while friends keep going, waiting for someone who's falling behind, getting down a person who can no longer walk. In 1996 Rob Hall stayed with his weakened client Doug Hansen and couldn't get down ([Advnture](https://www.advnture.com/climbing-mountaineering/what-was-the-1996-everest-disaster-the-chain-of-events-that-claimed-eight-lives-and-sparked-never-ending-controversy)). Co-op lets players feel that pressure with real people, and the debrief shows what every choice cost.
+
+## Testing and hosting
+
+A joint expedition is tested automatically: a local server and several browsers at once in Playwright, a PC browser and a phone browser in one room ([#29](https://github.com/albalaeff/Everest-Game/issues/29)). The room server will run on the project's free Cloudflare account; its secrets are already in the repository ([production.md](https://github.com/albalaeff/Everest-Game/blob/develop/docs/production.md)).
+
+Open question: in co-op, who leads the group, a player or an NPC guide? ([#34](https://github.com/albalaeff/Everest-Game/issues/34))
+
+Source: [spec.md → Co-op](https://github.com/albalaeff/Everest-Game/blob/develop/spec.md#co-op).

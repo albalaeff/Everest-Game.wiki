@@ -1,0 +1,50 @@
+# How we work
+
+Every piece of work is a GitHub issue on the [project board](https://github.com/users/albalaeff/projects/2). Two developers, albalaeff and bateks, each work with their own Claude Code. Most issues are carried out by Claude's agents, which run headless, one per issue. A person answers questions and reviews on the issue itself. Everything reaches `develop` through a pull request with green CI.
+
+## An issue's path
+
+1. **Handed over.** An issue belongs to whoever opened it. A `claude:<login>` label hands it to that person's Claude. While it carries `postponed`, nobody starts it.
+2. **The plan first.** Claude's first comment is the plan, with an estimate in the title (`[~$20] …`). An issue that changes what players see gets a preview instead: mockups of the screens, texts and buttons. If anything is unclear, Claude asks there and waits.
+3. **The work.**
+   - A branch `feature/<issue>-<short-description>` from the latest `develop`.
+   - Tests first, then the code.
+   - A PR into `develop` that says `Closes #<issue>` and ticks the task's boxes in `todo.md`.
+4. **The merge.** When CI is green: a squash merge into `develop`, and a closing comment on the issue (what changed, what to check by hand, what it cost). The issue's title gets the real cost (`[$9] [~$20] …`).
+5. **The preview.** Every merge into `develop` is published to the [preview](https://albalaeff.github.io/Everest-Game/). A release into `master` is the author's call.
+
+Each of Claude's milestone comments (the plan, the PR, CI's result, the closing) is a **handoff**: it ends with **Next** (the next step, and whose move it is) and **Waiting on**. Whoever comes next, on any machine, carries on from it.
+
+## Labels
+
+| Label | Meaning |
+| --- | --- |
+| `claude:albalaeff`, `claude:bateks` | Whose Claude takes the issue |
+| `model:fable` + `effort:max` | A complex issue: sizes L and XL, and the cores other work builds on |
+| `model:opus` + `effort:high` | A simpler one: sizes S and XS, and contained M |
+| `after:<n>` | Builds on #n: no agent starts it before #n merges, and it wakes by itself when #n does |
+| `postponed` | Nobody starts it yet |
+| `question` | A decision for the author ([Decisions and risks](Decisions-and-Risks)) |
+| `waiting:<login>` | Waits for that person's answer or review. The scripts set and clear it; don't touch it by hand |
+| `release` | Opening an issue with it cuts a release |
+
+## Done means
+
+- The checks pass:
+  - the workflow's: `uv run ruff check`, `uv run ruff format --check`, `uv run mypy scripts`, `uv run pytest`;
+  - the game's: `npm run lint`, `npm run format:check`, `npm run typecheck`, `npm test`, `npm run e2e`.
+- It works on a PC and on a phone, wherever it shows on screen.
+- Nothing is left unwired.
+- CI is green on the PR, and the PR is merged into `develop`.
+
+## The agent manager
+
+`scripts/agent_manager.py` watches GitHub every two minutes and starts one agent per issue that needs doing, at most three at a time, each in its own git worktree. It merges a PR whose CI is green by itself. An issue blocked by `after:<n>` waits; one held for a person waits for their answer.
+
+## Read more
+
+- [CLAUDE.md](https://github.com/albalaeff/Everest-Game/blob/develop/CLAUDE.md): the rules every session and agent follows.
+- [docs/workflow.md](https://github.com/albalaeff/Everest-Game/blob/develop/docs/workflow.md): how work goes from an issue to a merge, in full.
+- [docs/conventions.md](https://github.com/albalaeff/Everest-Game/blob/develop/docs/conventions.md): the Git workflow, modules, tests and the definition of done.
+- [docs/developer-setup.md](https://github.com/albalaeff/Everest-Game/blob/develop/docs/developer-setup.md): a new machine, from scratch.
+- [README → Agents](https://github.com/albalaeff/Everest-Game/blob/develop/README.md#agents): running the agent manager.
