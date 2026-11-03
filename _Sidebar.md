@@ -12,6 +12,7 @@
 - [Phone and PC](Phone-and-PC)
 - [Graphics, sound and interface](Graphics-Sound-Interface)
 - [Realism and sources](Realism-and-Sources)
+- [Medical library](Medical-Library)
 - [Glossary](Glossary)
 
 **The project**

@@ -1,0 +1,70 @@
+# Medical library
+
+Everything medical in the game rests on eleven open sources, each read in full on 3 November 2026: altitude illness, the body at altitude, cold injuries, the eyes and the first-aid kit. Every `medicine` record of the knowledge base cites one of them, and CI fails on a record that cites anything else, or on a source that no record cites ([#130](https://github.com/albalaeff/Everest-Game/issues/130)). Nothing here is medical advice: the game trains decisions, and gives no doses.
+
+## The sources
+
+| Source | Year | What the game takes from it |
+| --- | --- | --- |
+| [CDC Yellow Book 2026: High-Altitude Travel and Altitude Illness](https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/high-altitude-travel-and-altitude-illness.html) (Hackett, Shlim) | 2026 | Current guidance: acclimatization, the three illnesses, treatment, medicines, the hyperbaric bag |
+| [WMS 2024 Acute Altitude Illness guideline, summary](https://wms.org/magazine/1463/2024-Altitude-Summary/default.aspx) | 2024 | The Wilderness Medical Society's own summary of the 2024 guideline; the AMS classes by score |
+| [Omidi et al. 2025, a review of the WMS 2024 guidelines](https://doi.org/10.3390/ijerph22020284) | 2025 | What changed in 2024; frostbite and avalanche burial |
+| [The 2018 Lake Louise AMS Score](https://ora.ox.ac.uk/objects/uuid:caab0da0-71d4-4f22-a5df-7785a501ce57) (Roach et al.) | 2018 | The model of a climber's AMS |
+| [UIAA MedCom No 2: AMS, HAPE, HACE in the field](https://www.theuiaa.org/documents/mountainmedicine/English_UIAA_MedCom_Rec_No_2_AMS_HAPE_HACE_2012_V3.3.pdf) | 2012, updated 2024 | Risk factors, onset, symptoms, what to do on the spot, what else looks like it |
+| [UIAA MedCom No 3: Portable Hyperbaric Chambers](https://www.theuiaa.org/documents/mountainmedicine/English_UIAA_MedCom_Rec_No_3_Portable_Hyperbaric_Chambers_2012_V3-2.pdf) | 2012 | The hyperbaric bag |
+| [UIAA MedCom No 10: Extremes of Temperature on Drugs](https://www.theuiaa.org/documents/mountainmedicine/UIAA_MedCom_Rec_No_10_Drugs_at_Altitude_2008_V1-2.pdf) | 2008 | The first-aid kit in the cold and heat; side effects at altitude |
+| [UIAA MedCom No 20: Eye Problems on Expeditions](https://www.theuiaa.org/documents/mountainmedicine/Engl_UIAA_MedCom_Rec_No_20_Eye_problems_2020_V2-4.pdf) | 2021 | Snow blindness, retinal bleeds, eye surgery and contact lenses |
+| [UIAA MedCom No 22a: Drug Use and Misuse](https://www.theuiaa.org/documents/mountainmedicine/English_UIAA-MedCom-Rec-No-22a-Drug-misuse-2014-V1-2.pdf) | 2014 | Summit-day drugs on Everest, what each risks, what doesn't work |
+| [Medex: Travel at High Altitude](https://medex.org.uk/medex_book/Book%20update%20June%202011/English/TravelSafeHighv27A4.pdf) | 2008 | Symptoms in plain words, what to do, real cases for training |
+| [Wikipedia: Death zone](https://en.wikipedia.org/wiki/Death_zone) | — | Background on the death zone only |
+
+## How they rank
+
+1. **Current guidance:** CDC 2026 and WMS 2024. Treatment and medicines follow these.
+2. **The 2018 Lake Louise score:** the model of AMS. Its authors call it a research tool, so the game never presents it as a diagnosis.
+3. **UIAA and Medex:** symptoms, field actions, the kit, cases. Where they differ from the current guidance, the record keeps both versions and the game follows the guidance. For example, Medex still gives acetazolamide for HAPE; the 2024 guideline advises against it.
+4. **Wikipedia:** background, never a treatment.
+
+## What the mechanics take from them
+
+- **Acute mountain sickness (AMS) is the Lake Louise score.**
+  - Four symptoms are scored, 0–3 each: headache, stomach, fatigue, dizziness.
+  - AMS is a headache of at least 1 point and at least 3 points in all: mild 3–5, moderate 6–9, severe 10–12.
+  - A second score, 0–3, says what the symptoms did to the climber's day, up to evacuation.
+- **When it comes:**
+  - AMS 2–12 hours after arrival, rarely below 2,500 m. It passes in 12–48 hours without going higher.
+  - HACE 24–72 hours after arrival, rarely below about 4,000–4,300 m.
+  - HAPE after 1–5 days, rarely below about 3,000 m.
+- **What the climber feels and the partner sees:**
+  - HACE: staggering and confusion, like drunkenness, and often a climber who insists they're fine and asks to be left alone.
+  - HAPE: a sudden fall in pace, breathlessness at rest, cough, froth in the spit.
+- **What the player can do:**
+  - Stop and rest at the same altitude.
+  - Descend: 300 m eases AMS; severe illness needs 500–1,000 m, HAPE 1,000 m. The sick climber is carried, carries nothing and never goes alone.
+  - Oxygen, aiming at a saturation above 90%.
+  - The hyperbaric bag: worth 1,500–2,500 m of descent, for 60–120 minutes. Most climbers relapse within 12 hours, and above 7,000 m it's too hard to pump.
+  - Medicines, as actions without doses.
+- **The kit:** medical bags have been measured from −40 to +80 °C. A frozen ampoule is suspect; dexamethasone survives cold and heat; nifedipine capsules break down above 30 °C.
+- **The traps training teaches:**
+  - Dexamethasone hides the symptoms and dulls the sense of risk. In 2012, at least two thirds of the Everest climbers surveyed had been prescribed summit-day drugs.
+  - Hiding symptoms kills, and porters fall ill too.
+  - A stove in a closed tent gives carbon monoxide poisoning that looks like AMS.
+- **The eyes and frostbite:**
+  - UV light rises 4% per 300 m, and snow reflects 80% of it: snow blindness comes in minutes.
+  - Frostbite is a risk below 0 °C. A frozen part must never thaw and freeze again, and it's rewarmed at 37–39 °C.
+- **The death zone:** above 8,000 m nobody acclimatizes, and many deaths come from poor decisions.
+
+## Questions for the doctor
+
+No source in the library answers these. They wait for the doctor's review ([#93](https://github.com/albalaeff/Everest-Game/issues/93)):
+
+- How fast does the Lake Louise score climb, hour by hour, above the altitude a climber is acclimatized to?
+- How long can a climber with HACE at 8,000 m still walk down with help?
+- Is a hyperbaric bag used at all at the South Col, above the UIAA's practical limit?
+- How long do fingers take to freeze at −30 °C in a 50 km/h wind at 8,000 m?
+
+## In the repository
+
+- [content/library.json](https://github.com/albalaeff/Everest-Game/blob/develop/content/library.json): the library.
+- [content/facts/medicine.json](https://github.com/albalaeff/Everest-Game/blob/develop/content/facts/medicine.json): the records. The game reads every file in `content/facts/`.
+- [docs/conventions/knowledge-base.md → The medical library](https://github.com/albalaeff/Everest-Game/blob/develop/docs/conventions/knowledge-base.md#the-medical-library): the rules.

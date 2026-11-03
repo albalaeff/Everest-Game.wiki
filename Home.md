@@ -21,6 +21,7 @@ A free 2D game for the browser, on a PC and on a phone. You climb Everest by the
 | [Phone and PC](Phone-and-PC) | One game on every device, and why not a store app |
 | [Graphics, sound and interface](Graphics-Sound-Interface) | Silhouettes and gradients, synthesized sound, an honest screen |
 | [Realism and sources](Realism-and-Sources) | Where every number comes from, and the knowledge base |
+| [Medical library](Medical-Library) | The eleven sources the game's medicine rests on, and what the mechanics take from them |
 | [Glossary](Glossary) | Climbing and medical words used in the game and this wiki |
 
 ## The project
