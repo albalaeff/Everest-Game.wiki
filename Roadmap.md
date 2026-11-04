@@ -22,7 +22,7 @@ A decision sits one iteration before the work that needs its answer ([Decisions 
 ## Where things stand (4 November 2026)
 
 - **Done:**
-  - the knowledge base's format, its altitude medicine, the medical library, the South route, the tours, prices and Nepal's rules, and the questions for an expert;
+  - the knowledge base's format, its altitude medicine, the medical library, the South route, the tours, prices and Nepal's rules, the accident chronicle, and the questions for an expert;
   - the game's TypeScript project with its CI and preview;
   - the simulation core, and the game's scale: one ratio, 1:12, for the mountain's clock and the route;
   - the input layer;
@@ -31,7 +31,7 @@ A decision sits one iteration before the work that needs its answer ([Decisions 
   - rendering: the slope in layers, the camera on the climber;
   - the disclaimer and the beta mark;
   - the room server on Cloudflare: rooms by code or link, the expedition stepped on the server for every player, and the climb kept, alone and in a room.
-- **In progress:** the knowledge base's other records: oxygen, weather, cold, time and crowds, and the accident chronicle.
+- **In progress:** the knowledge base's last records: oxygen, weather, cold, time and crowds.
 - **Next in this iteration:**
   - the body model, oxygen, objective hazards and the on-screen gauges;
   - then the Icefall itself and the co-op test from a PC and a phone.
