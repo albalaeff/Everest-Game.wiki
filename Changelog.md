@@ -2,6 +2,12 @@
 
 What each pull request merged into `develop` changed in the game and the project, newest first. Chores and releases aren't listed. The wiki agent adds the lines as it brings the wiki up to date ([How we work](How-We-Work#the-wiki)).
 
+## 4 November 2026
+
+- [#135](https://github.com/albalaeff/Everest-Game/pull/135) **The South route in the knowledge base** ([#11](https://github.com/albalaeff/Everest-Game/issues/11)). 33 records, read from eleven sources: the altitudes of ten points from Lukla to the summit, each of the spec's eight sections' hazards and lessons, the Hillary Step today and before 2015, and five questions for the guide where no source read answers. No source read calls the old Hillary Step rock, and SummitPost, behind "the Icefall is the most dangerous section", refused the fetch ([The route](The-Route)).
+- [#136](https://github.com/albalaeff/Everest-Game/pull/136) **Tours, prices and Nepal's rules in the knowledge base** ([#13](https://github.com/albalaeff/Everest-Game/issues/13)). The three tours' prices, Sherpas, oxygen and service, and the permit, the guide ratio and the 7,000 m peak, still a bill. A version can now be marked an estimate, as the Nepalese operators' prices are. The guide ratio holds on peaks of 8,000 m and higher, so on Everest for the whole climb, and spec.md says so now ([Roles and tours](Roles-and-Tours), [Realism and sources](Realism-and-Sources)).
+- [#134](https://github.com/albalaeff/Everest-Game/pull/134) **Rooms on Cloudflare, and progress kept** ([#28](https://github.com/albalaeff/Everest-Game/issues/28)). Two players on two devices climb one expedition, joined by a code or a link. The room server runs it and sends every step to both. The climb is kept: a room on the server, never deleted, and the climb alone on the device. A player who leaves leaves their climber standing ([Co-op](Co-op), [Technical architecture](Technical-Architecture)).
+
 ## 3 November 2026
 
 - [#128](https://github.com/albalaeff/Everest-Game/pull/128) **The wiki agent** ([#126](https://github.com/albalaeff/Everest-Game/issues/126)). Every 6 hours the agent manager looks for PRs merged into `develop` since the wiki was last brought up to date. An agent updates the pages they touch and this changelog, and the manager pushes them to the wiki.

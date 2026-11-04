@@ -6,8 +6,8 @@ Two to four friends climb together online. The Sherpas and the other expeditions
 
 - **By code, with friends.** One player creates an expedition and sends friends a code or a link. There's no matchmaking with strangers, so no moderation is needed.
 - **Phones and PCs together.** It's the same game and the same server, which checks that every player has the same version ([Phone and PC](Phone-and-PC)).
-- **The server runs the expedition.** One expedition is one Cloudflare Durable Object, which keeps its state and sends updates to the players. Players send their actions, and the server works out bodies, weather and time with the same simulation as the single-player game. So the expedition doesn't break when the room's creator closes their tab.
-- **Free for small groups.** Durable Objects have been on Cloudflare's free Workers plan since April 2025 ([Tech Insider](https://tech-insider.org/cloudflare-durable-objects-multiplayer-game-server-2026/)), with a free limit of 100,000 requests a day ([Cloudflare](https://www.cloudflare.com/developer-platform/products/durable-objects/)).
+- **The server runs the expedition.** One expedition is one Cloudflare Durable Object, which keeps its state. Players send their actions; the room takes 20 steps a second with all of them, with the same simulation as the single-player game, and sends each step to every browser, which draws it and never steps on its own. So every player sees the same mountain, and the expedition doesn't break when the room's creator closes their tab.
+- **Free for small groups.** Durable Objects have been on Cloudflare's free Workers plan since April 2025 ([Tech Insider](https://tech-insider.org/cloudflare-durable-objects-multiplayer-game-server-2026/)), with a free limit of 100,000 requests a day ([Cloudflare](https://www.cloudflare.com/developer-platform/products/durable-objects/)). Its 13,000 GB·s a day hold about 28 hours of rooms in play ([production.md](https://github.com/albalaeff/Everest-Game/blob/develop/docs/production.md)).
 - **The fallback:** a direct browser-to-browser connection over WebRTC (PeerJS). It's free too, but players behind some routers need a relay server, and the expedition ends when its creator leaves ([PeerJS](https://peerjs.com/docs)).
 - **Talking:** text chat and the in-game radio. For voice, players use Discord or any other service.
 
@@ -21,8 +21,19 @@ Two to four friends climb together online. The Sherpas and the other expeditions
 | Roles | One player can be the leader and the others clients; NPC Sherpas are assigned to players |
 | Turnaround | The player descends to camp and becomes the coordinator: weather forecast, contact with Base Camp, calling for help |
 | Death | The player watches until the expedition ends; the debrief shows which decisions led to it |
-| Disconnection | An AI takes the climber to the nearest camp, and the player can rejoin with the same code |
-| Saves | The server saves the expedition in camps; the same group can carry on later |
+| Disconnection | An AI takes the climber to the nearest camp, and the player can rejoin with the same code ([#45](https://github.com/albalaeff/Everest-Game/issues/45)); until then the climber stops where it stands |
+| Saves | The server keeps the expedition as it goes and never deletes it, so the same group carries on later where it left off |
+
+## The rooms built so far
+
+Since [#28](https://github.com/albalaeff/Everest-Game/issues/28), two players on two devices climb one expedition on the [latest build](https://albalaeff.github.io/Everest-Game/).
+
+- **The start.** After the disclaimer: [Alone], [Start over] when a climb is saved on the device, [Together: a new room], or a room's code and [Join] ([Gameplay and controls](Gameplay-and-Controls#starting-a-climb)). A code is five letters and digits with no look-alikes (no O and 0, no I and 1), typed in any case.
+- **The link.** In a room the address is the link to share, `…/?room=<code>`; opened, it joins that room after the disclaimer. "You have joined room K7PX3" shows on joining, with [Copy link], and goes after 15 seconds, so the code never sits over the climb.
+- **Seats.** A room has a seat for each of the scenario's climbers, taken in the order of joining: two on today's stand-in section, so a third player is told the room is full. A seat is the browser's, by a random token it keeps: a reload, a lost connection or a visit tomorrow gets the same climber back. No account, no name.
+- **What goes wrong is said** at the top of the screen: a connection lost, tried again every two seconds; a room that doesn't exist, or is full, with [Back] to the start.
+- **The version at the door.** A page of another build is asked to reload, once; still old after it, it says the game is being updated.
+- **Progress is kept, and no room is deleted**, as albalaeff asked. A room is saved when a player takes a seat, every ten seconds of play and when the last one leaves. Then it waits, paused, with its climbers where they were, however long it takes. A player who leaves leaves their climber standing, not walking on alone.
 
 ## What co-op adds to training
 
@@ -30,7 +41,7 @@ The hardest decisions on the mountain are made as a group: turning around while 
 
 ## Testing and hosting
 
-A joint expedition is tested automatically: a local server and several browsers at once in Playwright, a PC browser and a phone browser in one room ([#29](https://github.com/albalaeff/Everest-Game/issues/29)). The room server will run on the project's free Cloudflare account; its secrets are already in the repository ([production.md](https://github.com/albalaeff/Everest-Game/blob/develop/docs/production.md)).
+A joint expedition is tested automatically: the room's rules in Node, and in Playwright two browsers at once in one room against a local room server, with a reload, a full room and an unknown code. A PC browser and a phone browser climbing the Icefall together come next ([#29](https://github.com/albalaeff/Everest-Game/issues/29)). The room server runs on the project's free Cloudflare account as `everest-room`, deployed with every merge into `develop` before the preview's page ([Technical architecture](Technical-Architecture#where-it-runs)).
 
 Open question: in co-op, who leads the group, a player or an NPC guide? ([#34](https://github.com/albalaeff/Everest-Game/issues/34))
 

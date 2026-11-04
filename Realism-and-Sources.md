@@ -19,18 +19,19 @@ Every number, mechanic and piece of advice in the game comes from an open source
 The records are JSON files in [`content/facts/`](https://github.com/albalaeff/Everest-Game/tree/develop/content/facts), one per area. CI checks every record: one without a source or a check date can't be merged.
 
 - **A fact** is what the sources say. It has one version when they agree, or one per source when they don't. Each version has a value or a range with a unit, the source's title and link, and the day someone checked it.
+- **An estimate:** a version whose source estimates its number rather than listing or measuring it, as with the prices of Nepalese operators, who mostly publish none, is marked as one. The experts' lists say so, and the game will wherever it shows the number.
 - **A coefficient** is a number the model is tuned with that no source states, such as a fatigue rate. It names the facts it was fitted to: the game's scale, 1:12, is fitted to the 12 hours some climbers took from the South Col to the summit on 20 May 2026.
 - **Status:** each record is `source only` until an expert reviews it, then `expert-reviewed`. The game tells the player which.
 - **What never goes in:** a dose (CI refuses a number in mg, µg, g, mL or IU, alone or per something, as in mg/kg), a number no source or fit supports (that becomes a question for an expert), anything about the real dead beyond facts and a source.
 
-On 3 November 2026 the base holds 154 records, 130 of them on medicine. Every medicine record cites the [Medical library](Medical-Library), and CI checks that too. The areas being filled now:
+On 4 November 2026 the base holds 203 records, 130 of them on medicine, 33 on the route, 12 on the tours and 4 on Nepal's rules. Every medicine record cites the [Medical library](Medical-Library), and CI checks that too. The page and the room server read the same records. The areas being filled now:
 
 | Area | Issue |
 | --- | --- |
 | Altitude medicine | [#10](https://github.com/albalaeff/Everest-Game/issues/10), done; the medical library, [#130](https://github.com/albalaeff/Everest-Game/issues/130) |
-| The route | [#11](https://github.com/albalaeff/Everest-Game/issues/11) |
+| The route | [#11](https://github.com/albalaeff/Everest-Game/issues/11), done ([The route](The-Route)) |
 | Oxygen, weather, cold, time, crowds | [#12](https://github.com/albalaeff/Everest-Game/issues/12) |
-| Tours, prices and rules | [#13](https://github.com/albalaeff/Everest-Game/issues/13) |
+| Tours, prices and rules | [#13](https://github.com/albalaeff/Everest-Game/issues/13), done ([Roles and tours](Roles-and-Tours)) |
 | The accident chronicle | [#14](https://github.com/albalaeff/Everest-Game/issues/14) |
 | Questions for an expert | [#15](https://github.com/albalaeff/Everest-Game/issues/15) |
 

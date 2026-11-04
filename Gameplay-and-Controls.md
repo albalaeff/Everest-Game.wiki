@@ -10,6 +10,15 @@ The game has three layers, as a real expedition does: planning in camp, moving o
 
 The game runs in real time, not in turns: the mountain, the weather and the crowd go on whether or not the player acts, and all players move at once. You can turn around at any stage. Symptoms, strong wind or a queue are all reasons to descend, and the debrief counts that as a correct decision, not a loss.
 
+## Starting a climb
+
+The game opens on the disclaimer. After [I understand] comes the start ([#28](https://github.com/albalaeff/Everest-Game/issues/28)):
+
+- **[Alone]** goes on with the climb saved on the device, from where the climber stood. **[Start over]**, there only when a climb is saved, begins anew at the bottom.
+- **[Together: a new room]**, or a friend's code and **[Join]**, climbs in a room ([Co-op](Co-op#the-rooms-built-so-far)). A link with a code skips the choice.
+
+The climb alone is saved on the device every ten seconds of play and when the tab is hidden, so a reload, or a visit tomorrow, finds the climber where it was, standing. It's a resume point: it only goes on, and can't replay a decision. Saves in camps come later ([#60](https://github.com/albalaeff/Everest-Game/issues/60)).
+
 ## Controls
 
 | Action | On a PC | On a phone |

@@ -4,18 +4,18 @@ A free 2D game for the browser, on a PC and on a phone. You climb Everest by the
 
 > **The game trains knowledge and decisions.** It doesn't replace a mountaineering course, an instructor or a doctor. Until a mountain guide and a doctor have reviewed it, it is marked "not reviewed by an expert".
 
-**Where it stands (3 November 2026):** iteration 1 of 8, the knowledge base and the Icefall prototype. Built so far: the simulation core, with the game's scale (an hour on the mountain in five minutes of play); the controls for keys, mouse, touch and gamepad; the slope physics, with fixed ropes, cowstails, the jumar and ladders; the slope drawn in layers; the disclaimer; and the knowledge base's altitude medicine, behind a medical library of eleven sources. You can open the [latest build](https://albalaeff.github.io/Everest-Game/) on a PC or a phone, and follow the progress on the [project board](https://github.com/users/albalaeff/projects/2).
+**Where it stands (4 November 2026):** iteration 1 of 8, the knowledge base and the Icefall prototype. Built so far: the simulation core, with the game's scale (an hour on the mountain in five minutes of play); the controls for keys, mouse, touch and gamepad; the slope physics, with fixed ropes, cowstails, the jumar and ladders; the slope drawn in layers; the disclaimer; rooms on Cloudflare, where two players on two devices climb one expedition, by a code or a link; the climb kept, alone on the device and in a room on the server; and the knowledge base's altitude medicine, behind a medical library of eleven sources, the South route, the tours and Nepal's rules. You can open the [latest build](https://albalaeff.github.io/Everest-Game/) on a PC or a phone, alone or with a friend, and follow the progress on the [project board](https://github.com/users/albalaeff/projects/2).
 
 ## The game
 
 | Page | What it covers |
 | --- | --- |
 | [Concept](Concept) | What the game is for, and the decisions behind it |
-| [The route](The-Route) | The South route, section by section: hazards and lessons |
-| [Roles and tours](Roles-and-Tours) | Client or leader; cheap, guided and premium tours |
+| [The route](The-Route) | The South route, section by section: altitudes, hazards and lessons |
+| [Roles and tours](Roles-and-Tours) | Client or leader; cheap, guided and premium tours; Nepal's rules |
 | [Simulation](Simulation) | The body at altitude, oxygen, weather, time, crowds, hazards |
 | [Gameplay and controls](Gameplay-and-Controls) | Camp, slope and decisions; the controls on PC and phone; how long it takes |
-| [Co-op](Co-op) | 2–4 players by room code, phones and PCs together |
+| [Co-op](Co-op) | 2–4 players by room code or link, phones and PCs together; the rooms built so far |
 | [Training](Training) | The modules, "In real life" cards and the debrief |
 | [Real accidents](Real-Accidents) | The chronicle, and the accidents that become scenarios |
 | [Phone and PC](Phone-and-PC) | One game on every device, and why not a store app |

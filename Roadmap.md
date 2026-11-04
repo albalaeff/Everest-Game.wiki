@@ -19,10 +19,10 @@ The plan has nine milestones in eight two-week iterations. It's a first plan: th
 
 A decision sits one iteration before the work that needs its answer ([Decisions and risks](Decisions-and-Risks)).
 
-## Where things stand (3 November 2026)
+## Where things stand (4 November 2026)
 
 - **Done:**
-  - the knowledge base's format, its altitude medicine, the medical library and the questions for an expert;
+  - the knowledge base's format, its altitude medicine, the medical library, the South route, the tours, prices and Nepal's rules, and the questions for an expert;
   - the game's TypeScript project with its CI and preview;
   - the simulation core, and the game's scale: one ratio, 1:12, for the mountain's clock and the route;
   - the input layer;
@@ -30,11 +30,10 @@ A decision sits one iteration before the work that needs its answer ([Decisions 
   - fixed ropes, cowstails, the jumar and ladders;
   - rendering: the slope in layers, the camera on the climber;
   - the disclaimer and the beta mark;
-  - the Cloudflare account for the room server.
-- **In progress:** the knowledge base's other records: the route, oxygen and weather, tours and prices, the accident chronicle.
+  - the room server on Cloudflare: rooms by code or link, the expedition stepped on the server for every player, and the climb kept, alone and in a room.
+- **In progress:** the knowledge base's other records: oxygen, weather, cold, time and crowds, and the accident chronicle.
 - **Next in this iteration:**
   - the body model, oxygen, objective hazards and the on-screen gauges;
-  - the room server;
   - then the Icefall itself and the co-op test from a PC and a phone.
 
 ## Following progress

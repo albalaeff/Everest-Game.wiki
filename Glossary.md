@@ -45,13 +45,13 @@ The climbing, medical and route words used in the game and in this wiki, in plai
 | --- | --- |
 | Lukla | The mountain airstrip where the trek begins |
 | Base Camp | The expedition's home under the Icefall, at 5,364 m |
-| Khumbu Icefall | The broken, moving glacier above Base Camp, the most dangerous section of the route |
+| Khumbu Icefall | The broken, moving glacier above Base Camp, one of the most dangerous sections of the route |
 | Western Cwm | A long, high glacier valley between Camp 1 and Camp 2 ("cwm" is said "koom") |
 | Lhotse Face | The steep ice wall from Camp 2 up to Camp 3 |
 | South Col | The saddle between Everest and Lhotse; the last camp, Camp 4 |
 | Balcony | A small platform on the ridge above the South Col, on the way to the summit |
 | South Summit | A snow dome on the ridge below the summit |
-| Hillary Step | A steep step on the summit ridge; once rock, a snow slope since the 2015 earthquake |
+| Hillary Step | A steep step on the summit ridge: a vertical wall about 12 m high until the 2015 earthquake, a steep snow slope since |
 
 ## People
 

@@ -20,7 +20,8 @@ The live list is the board's [Decisions](https://github.com/users/albalaeff/proj
 ## Decided so far
 
 - **Phone and PC are one game.** A web game for every device, installable on a phone as a PWA; phones and PCs share rooms. A store app wrapping the same code may come later ([Phone and PC](Phone-and-PC)).
-- **The room server runs on Cloudflare** Workers and Durable Objects, on the author's free account. WebRTC is the fallback ([Co-op](Co-op)).
+- **The room server runs on Cloudflare** Workers and Durable Objects, on the author's free account, built in [#28](https://github.com/albalaeff/Everest-Game/issues/28). WebRTC is the fallback ([Co-op](Co-op)).
+- **Progress is kept, alone and in a room, and no room is deleted**, paused or not: climbers stay where they were when their players left. The room's code shows only on joining, not during the climb (albalaeff, on [#28](https://github.com/albalaeff/Everest-Game/issues/28)).
 - **Development starts with the riskiest part**: the Icefall prototype, then the summit push, then the whole route ([Roadmap](Roadmap)).
 
 ## Risks

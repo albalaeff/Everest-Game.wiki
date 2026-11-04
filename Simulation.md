@@ -23,7 +23,8 @@ The model's coefficients live in the [knowledge base](Realism-and-Sources), not 
 
 ## How the engine runs
 
-- **Real time.** The core takes 20 steps a second, and the page and the room server keep calling it whether or not anyone acts. A slow phone and a fast PC take the same steps a second.
+- **Real time.** The core takes 20 steps a second, and the page and the room server keep calling it whether or not anyone acts. A slow phone and a fast PC take the same steps a second, even below ten frames a second, and a tab back from the background goes on where it paused.
+- **In a room, the room is the clock.** The room server takes the steps, with every player's actions since the last one, and sends each step to every browser, which takes them in order and never steps on its own ([Co-op](Co-op)).
 - **The mountain's clock.** Over the seconds of play runs the mountain's own time, 12 times faster, from the scenario's start date and hour. It jumps over what camp skips, a night or a rest day. It counts the core's steps, so it never drifts, and one clock serves the whole expedition, in co-op too.
 - **Everyone moves at once.** One step takes every climber's actions together, so who goes first never depends on whose message reached the server first.
 - **Same seed, same expedition.** The same seed and the same actions give the same result. That lets the room server run the expedition every player sees, and lets a balance runner play thousands of expeditions to check that dangerous strategies stay dangerous.

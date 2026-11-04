@@ -17,15 +17,15 @@ Open question: is a store listing needed, and when? ([#91](https://github.com/al
 - **Controls.** The left thumb walks and sets the pace on a round joystick that appears where the thumb lands. The right thumb has the cowstails, the jumar and the oxygen flow. The ice axe and crampons are taps on the slope. Both thumbs work at once. Buttons are at least 48 px (the right thumb's 64 px) and stay clear of the notch. The radio has ready phrases, because typing mid-climb is slow ([Gameplay and controls](Gameplay-and-Controls)).
 - **Screen.** Climbing is in landscape: held upright, the phone asks to be turned, because iPhones don't let a web page turn itself. Camp, menus, training cards and the debrief work in portrait too.
 - **Performance.** 30 frames a second on a mid-range phone, 60 where it can. A quality setting reduces the parallax layers and particles. In camp, when nothing moves, the frame rate drops to save the battery.
-- **Interruptions.** A call, another app or a locked screen pauses the single-player game and lets go of every control, so the climber doesn't walk on alone. A resume point keeps the place, but it can't replay a decision: saves stay in camps only. In co-op, leaving is a disconnection: the AI takes the climber to the nearest camp, and the player rejoins with the same code.
-- **Saves on an iPhone.** Safari deletes a site's data after seven days of use without a visit to it, but an app installed on the home screen keeps its data ([WebKit](https://webkit.org/blog/10218/full-third-party-cookie-blocking-and-more/)). So on an iPhone the game offers to install itself, keeps an export to a file, and stores co-op expeditions on the server.
+- **Interruptions.** A call, another app or a locked screen pauses the single-player game and lets go of every control, so the climber doesn't walk on alone. The climb is saved on the device as the tab goes, and goes on where it paused. That resume point keeps the place, but it can't replay a decision: saves stay in camps only. In co-op, leaving is a disconnection: the AI takes the climber to the nearest camp, and the player rejoins with the same code. For now the climber stops where it stands, and the same browser gets it back by the code or the link ([Co-op](Co-op#the-rooms-built-so-far)).
+- **Saves on an iPhone.** Safari deletes a site's data after seven days of use without a visit to it, but an app installed on the home screen keeps its data ([WebKit](https://webkit.org/blog/10218/full-third-party-cookie-blocking-and-more/)). So on an iPhone the game offers to install itself, keeps an export to a file, and stores co-op expeditions on the server. The rooms are on the server already; the climb alone is in the browser's IndexedDB, which the seven days reach until the game can be installed.
 - **Sound** starts with the player's first touch in the menu, since phones allow sound only after one.
 - **Long sessions.** Camps already split the expedition; on a phone the game says in each camp how long the next section takes.
 
 ## Cross-play
 
 - The server doesn't know or care which device a player uses: every device sends the same actions.
-- The server checks the game's version when a player joins, and asks an old one to reload. An installed PWA updates on its next launch.
+- The server checks the game's version when a player joins, and asks an old one to reload, once: a page still old after it says the game is being updated. An installed PWA updates on its next launch.
 - No action depends on reaction speed, and pace comes from the body model, not from how fast a finger moves.
 - Tests run the game on a PC, an emulated Android phone and an emulated iPhone. Before each release it's checked on a real iPhone and a real Android phone.
 
