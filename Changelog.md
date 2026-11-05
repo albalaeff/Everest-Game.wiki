@@ -2,6 +2,10 @@
 
 What each pull request merged into `develop` changed in the game and the project, newest first. Chores and releases aren't listed. The wiki agent adds the lines as it brings the wiki up to date ([How we work](How-We-Work#the-wiki)).
 
+## 5 November 2026
+
+- [#153](https://github.com/albalaeff/Everest-Game/pull/153) **More of the window for a big issue** ([#152](https://github.com/albalaeff/Everest-Game/issues/152)). An agent that read more than a quarter of its window to begin compacted again and again until Claude Code stopped it, as #26's did, for $27.87 and nothing left. The manager now puts `compact:50` on its issue, then `compact:100` after a run at 50%, and the next agent compacts there; at 100% its log says to split the issue. A person can put one on an issue they know is big ([How we work](How-We-Work#the-agent-manager)).
+
 ## 4 November 2026
 
 - [#148](https://github.com/albalaeff/Everest-Game/pull/148) **The instruments run without WebGL.** On a device with no WebGL the climb went on but the clock, the altitude, the gauge and the self-check showed their first values only; they now change on every frame ([Graphics, sound and interface](Graphics-Sound-Interface#built-so-far)).

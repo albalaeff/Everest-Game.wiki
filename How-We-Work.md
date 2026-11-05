@@ -23,6 +23,7 @@ Each of Claude's milestone comments (the plan, the PR, CI's result, the closing)
 | `model:fable` + `effort:max` | A complex issue: sizes L and XL, and the cores other work builds on |
 | `model:opus` + `effort:high` | A simpler one: sizes S and XS, and contained M |
 | `after:<n>` | Builds on #n: no agent starts it before #n merges, and it wakes by itself when #n does |
+| `compact:50`, `compact:100` | Its agents compact their conversation at half the window, or the whole of it, instead of a quarter. The manager puts them on ([The agent manager](#the-agent-manager)); a person may, on an issue they know is big |
 | `postponed` | Nobody starts it yet |
 | `question` | A decision for the author ([Decisions and risks](Decisions-and-Risks)) |
 | `waiting:<login>` | Waits for that person's answer or review. The scripts set and clear it; don't touch it by hand |
@@ -40,6 +41,8 @@ Each of Claude's milestone comments (the plan, the PR, CI's result, the closing)
 ## The agent manager
 
 `scripts/agent_manager.py` watches GitHub every two minutes and starts one agent per issue that needs doing, at most three at a time, each in its own git worktree. It merges a PR whose CI is green by itself. An issue blocked by `after:<n>` waits; one held for a person waits for their answer.
+
+An agent's conversation is compacted at a quarter of its window, about 240K tokens, so a long run costs less. An agent that reads more than that to begin reads it all again after each compaction, until Claude Code stops it. The manager then puts `compact:50` on its issue, or `compact:100` after a run at 50%, and starts the next agent there; at 100% its log says to split the issue ([#152](https://github.com/albalaeff/Everest-Game/issues/152)).
 
 ## The wiki
 
