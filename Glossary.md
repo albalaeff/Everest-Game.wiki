@@ -19,10 +19,12 @@ The climbing, medical and route words used in the game and in this wiki, in plai
 | Jumar | A rope clamp that slides up a fixed rope and locks under load |
 | Crampons | Metal spikes strapped to the boots for walking on ice and hard snow |
 | Ice axe | A climber's axe, for balance and holding on steep ice |
+| Self-arrest | Stopping your own slide on snow or ice by digging in the ice axe, which works only in the first moments |
 | Crevasse | A deep crack in a glacier; on the Icefall it's often crossed by an aluminium ladder |
 | Serac | A block or tower of glacier ice that can collapse without warning |
 | Cornice | An overhang of snow on the edge of a ridge, which can break off |
 | Jet stream | The fast high-altitude wind; when it sits on the summit, nobody can climb |
+| Wind chill | How cold the air feels on bare skin in the wind: colder than the thermometer says, never below the air's own temperature |
 | Snow plume | Snow blown off the summit by the wind; its length shows the wind's strength |
 | Bottle, regulator, mask | Supplementary oxygen: the cylinder, the valve that sets the flow in litres a minute, and the mask |
 | Pulse oximeter | A clip on the finger that shows blood oxygen (SpO2) and pulse |

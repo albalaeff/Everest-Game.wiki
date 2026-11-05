@@ -19,22 +19,29 @@ The plan has nine milestones in eight two-week iterations. It's a first plan: th
 
 A decision sits one iteration before the work that needs its answer ([Decisions and risks](Decisions-and-Risks)).
 
-## Where things stand (4 November 2026)
+## Where things stand (5 November 2026)
 
 - **Done:**
-  - the knowledge base's format, its altitude medicine, the medical library, the South route, the tours, prices and Nepal's rules, the accident chronicle, and the questions for an expert;
+  - the knowledge base: its format, altitude medicine, the medical library, the South route, oxygen, weather, cold, time and crowds, the tours, prices and Nepal's rules, the accident chronicle, and the questions for an expert;
   - the game's TypeScript project with its CI and preview;
   - the simulation core, and the game's scale: one ratio, 1:12, for the mountain's clock and the route;
+  - the body model: blood oxygen, fatigue and the pace, setting each climber's speed;
+  - bottled oxygen: the bottles, the flow and the pressure gauge;
+  - objective hazards by the hour and the weather, and the ice axe's self-arrest;
   - the input layer;
   - slope physics;
   - fixed ropes, cowstails, the jumar and ladders;
-  - rendering: the slope in layers, the camera on the climber;
-  - the disclaimer and the beta mark;
+  - rendering: the slope in layers, the camera on the climber, the zoom from 10 to 100 m;
+  - the disclaimer, the beta mark, the clock, the altitude, the bottle's gauge and the self-check on screen;
+  - the design guidelines for what the player sees, hears and touches;
   - the room server on Cloudflare: rooms by code or link, the expedition stepped on the server for every player, and the climb kept, alone and in a room.
-- **In progress:** the knowledge base's last records: oxygen, weather, cold, time and crowds.
-- **Next in this iteration:**
-  - the body model, oxygen, objective hazards and the on-screen gauges;
-  - then the Icefall itself and the co-op test from a PC and a phone.
+- **In progress:**
+  - the Icefall itself, from Base Camp to Camp 1 ([#26](https://github.com/albalaeff/Everest-Game/issues/26));
+  - the graphics and animation, toward the visual target ([#149](https://github.com/albalaeff/Everest-Game/issues/149));
+  - more realism in the physics, the body and the dangers ([#145](https://github.com/albalaeff/Everest-Game/issues/145)).
+- **Next:**
+  - in this iteration, the co-op test from a PC and a phone, once the Icefall is in ([#29](https://github.com/albalaeff/Everest-Game/issues/29));
+  - after #145: speeds and effort from measurements ([#150](https://github.com/albalaeff/Everest-Game/issues/150)), and falls that hurt ([#151](https://github.com/albalaeff/Everest-Game/issues/151)).
 
 ## Following progress
 

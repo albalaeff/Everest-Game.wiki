@@ -54,5 +54,6 @@ The agent manager keeps this wiki up to date with `develop` ([#126](https://gith
 - [CLAUDE.md](https://github.com/albalaeff/Everest-Game/blob/develop/CLAUDE.md): the rules every session and agent follows.
 - [docs/workflow.md](https://github.com/albalaeff/Everest-Game/blob/develop/docs/workflow.md): how work goes from an issue to a merge, in full.
 - [docs/conventions.md](https://github.com/albalaeff/Everest-Game/blob/develop/docs/conventions.md): the Git workflow, modules, tests and the definition of done.
+- [docs/guidelines.md](https://github.com/albalaeff/Everest-Game/blob/develop/docs/guidelines.md): the design guidelines every change to what the player sees, hears or touches follows ([Graphics, sound and interface](Graphics-Sound-Interface#design-guidelines)).
 - [docs/developer-setup.md](https://github.com/albalaeff/Everest-Game/blob/develop/docs/developer-setup.md): a new machine, from scratch.
 - [README → Agents](https://github.com/albalaeff/Everest-Game/blob/develop/README.md#agents): running the agent manager.

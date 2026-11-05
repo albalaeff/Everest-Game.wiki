@@ -32,4 +32,28 @@ Synthesized in the browser, with no licensed recordings.
 - **The turnaround time** is set before the summit push and shows on the clock as a red mark.
 - **Russian and English**, switched in the menu. Metres and °C, or feet and °F.
 
+## Design guidelines
+
+Since [#132](https://github.com/albalaeff/Everest-Game/issues/132), Everest has its own design guidelines, in the manner of Apple's Human Interface Guidelines: [docs/guidelines.md](https://github.com/albalaeff/Everest-Game/blob/develop/docs/guidelines.md). Every change to what the player sees, hears or touches follows them. Seven principles decide where no rule fits:
+
+1. **The mountain is the interface.** What a climber would know shows on the mountain and the gear; the screen adds only what they know at a glance.
+2. **Readable before beautiful.** The climber, the rope, the anchors and the ladders read at a glance on a phone at arm's length, at night and in a storm.
+3. **Every cue twice.** A colour comes with a shape or a word, a sound with a picture, a vibration with a sound or a picture.
+4. **One game on every device.** A device changes the layout, never what the player can know or do.
+5. **Easy hands, hard decisions.** The difficulty is in the decisions, never in reflexes, and a slip of a finger never makes a fatal mistake.
+6. **Kind for six hours.** Nothing flashes or shakes, nothing is held for long, the frame rate is steady, the phone stays cool, and a pause keeps the player's place.
+7. **Teach by doing.** A control is learned where the slope first needs it, one at a time.
+
+Four pages hold the rules, each with its source (Apple, the Game Accessibility and Xbox Accessibility Guidelines, WCAG 2.2, Android, web.dev, PixiJS and others), what it means in Everest and how to check it: the interface, usability, graphics and performance. Where the game falls short, the rule names the issue that brings it, mostly the final style ([#86](https://github.com/albalaeff/Everest-Game/issues/86)) and smooth motion within the frame budgets ([#90](https://github.com/albalaeff/Everest-Game/issues/90)).
+
+## Built so far
+
+On the [latest build](https://albalaeff.github.io/Everest-Game/):
+
+- **The slope in layers**, with the camera on the climber and three graphics levels, High, Medium and Low, on the [Graphics: …] button ([#19](https://github.com/albalaeff/Everest-Game/issues/19)).
+- **The zoom**: 10, 20, 50 or 100 m of slope from the top of the screen to the bottom ([#142](https://github.com/albalaeff/Everest-Game/issues/142); the controls in [Gameplay and controls](Gameplay-and-Controls#controls)). The camera glides to a new level in a quarter of a second, and the climber stays where they are on the screen. Far out, a climber is never drawn under 24 px tall, nor a rope, a ladder or the ground's edge under 1.5 px wide; above that, everything is true to scale. At 100 m the ground runs on past the section's ends, and the ice in front fades out between 20 and 50 m.
+- **The hazards are shown, never written** ([#24](https://github.com/albalaeff/Everest-Game/issues/24)): ice towers stand over a serac's stretch and loaded snow lies along an avalanche slope, so the player sees where not to linger; a hidden crevasse shows nothing. While one goes, its ice or snow comes down over the stretch and the picture shakes. The dead lie flat and dim.
+- **The instruments**, at the top of the screen in translucent panels ([#25](https://github.com/albalaeff/Everest-Game/issues/25)): the mountain's time, the altitude, and the oxygen bottle's gauge, its pressure in bar and the bottles left, or "Empty". The flow, in L/min, shows on the oxygen's control. Without WebGL they still run, on every frame.
+- **The self-check**, on Tab or [Check yourself]: the symptoms in words (out of breath, thirsty, hungry, sleepy, or none), the pulse oximeter's SpO2, and the fingers' colour, warm, pale or blue, read for now off the SpO2 (from 90%, from 80%, below). [Close] or Escape shuts it. How tired a climber is shows in how they move, not here.
+
 Source: [spec.md → Graphics, sound and interface](https://github.com/albalaeff/Everest-Game/blob/develop/spec.md#graphics-sound-and-interface).
