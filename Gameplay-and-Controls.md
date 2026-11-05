@@ -14,10 +14,12 @@ The game runs in real time, not in turns: the mountain, the weather and the crow
 
 The game opens on the disclaimer. After [I understand] comes the start ([#28](https://github.com/albalaeff/Everest-Game/issues/28)):
 
-- **[Alone]** goes on with the climb saved on the device, from where the climber stood. **[Start over]**, there only when a climb is saved, begins anew at the bottom.
+- **[Alone]** goes on with the climb saved on the device, from where the climber stood. **[Start over]**, there only when a climb is saved, begins anew at Base Camp, at 03:00.
 - **[Together: a new room]**, or a friend's code and **[Join]**, climbs in a room ([Co-op](Co-op#the-rooms-built-so-far)). A link with a code skips the choice.
 
 The climb alone is saved on the device every ten seconds of play and when the tab is hidden, so a reload, or a visit tomorrow, finds the climber where it was, standing. It's a resume point: it only goes on, and can't replay a decision. Saves in camps come later ([#60](https://github.com/albalaeff/Everest-Game/issues/60)).
+
+The climb is the Khumbu Icefall, from Base Camp to Camp 1 ([#26](https://github.com/albalaeff/Everest-Game/issues/26), [The route](The-Route#the-icefall-built-so-far)). Reaching Camp 1's tents shows how long it took, and [Continue] closes the notice; the camp screen, and the way on to Camp 2, come later ([#53](https://github.com/albalaeff/Everest-Game/issues/53), [#54](https://github.com/albalaeff/Everest-Game/issues/54)).
 
 ## Controls
 
@@ -63,7 +65,7 @@ One ratio, 1:12, sets both the mountain's clock and the route ([#116](https://gi
 
 - **The clock.** An hour on the mountain passes in five minutes of play, on every section, and every player in co-op shares it. Nights, rest days and waits for a window are skipped from camp.
 - **The route.** Each section is drawn at a twelfth of its real length and height, so its steepness is real. The climber, the ladders, the crevasses and the seracs are life-size.
-- **The walk.** The climber walks at real speed, so a section takes its real hours on the mountain's clock.
+- **The walk.** The climber walks at real speed, so a section takes its real hours on the mountain's clock: a steady crossing of the Icefall, 280 m drawn, takes 5.1 hours, about 25 minutes of play ([#26](https://github.com/albalaeff/Everest-Game/issues/26)).
 - **The altimeter** reads the section's real altitude at the point reached, plus the drawn ground's own ups and downs at life size: a 10 m fall into a crevasse reads 10 m, not 120.
 
 The ratio is fitted to the longest summit day in the knowledge base: 12 hours from the South Col to the summit, in the queue of 20 May 2026, plays in an hour, within the 60–90 minutes the push is given. The clock and the altimeter show at the top of the screen, beside the oxygen bottle's gauge ([#25](https://github.com/albalaeff/Everest-Game/issues/25), [Graphics, sound and interface](Graphics-Sound-Interface#built-so-far)).

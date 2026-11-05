@@ -26,11 +26,11 @@ Two to four friends climb together online. The Sherpas and the other expeditions
 
 ## The rooms built so far
 
-Since [#28](https://github.com/albalaeff/Everest-Game/issues/28), two players on two devices climb one expedition on the [latest build](https://albalaeff.github.io/Everest-Game/).
+Since [#28](https://github.com/albalaeff/Everest-Game/issues/28), two players on two devices climb one expedition on the [latest build](https://albalaeff.github.io/Everest-Game/), across the Khumbu Icefall since [#26](https://github.com/albalaeff/Everest-Game/issues/26) ([The route](The-Route#the-icefall-built-so-far)).
 
 - **The start.** After the disclaimer: [Alone], [Start over] when a climb is saved on the device, [Together: a new room], or a room's code and [Join] ([Gameplay and controls](Gameplay-and-Controls#starting-a-climb)). A code is five letters and digits with no look-alikes (no O and 0, no I and 1), typed in any case.
 - **The link.** In a room the address is the link to share, `…/?room=<code>`; opened, it joins that room after the disclaimer. "You have joined room K7PX3" shows on joining, with [Copy link], and goes after 15 seconds, so the code never sits over the climb.
-- **Seats.** A room has a seat for each of the scenario's climbers, taken in the order of joining: two on today's stand-in section, so a third player is told the room is full. A seat is the browser's, by a random token it keeps: a reload, a lost connection or a visit tomorrow gets the same climber back. No account, no name.
+- **Seats.** A room has a seat for each of the scenario's climbers, taken in the order of joining: two on today's Icefall, so a third player is told the room is full. A seat is the browser's, by a random token it keeps: a reload, a lost connection or a visit tomorrow gets the same climber back. No account, no name.
 - **What goes wrong is said** at the top of the screen: a connection lost, tried again every two seconds; a room that doesn't exist, or is full, with [Back] to the start.
 - **The version at the door.** A page of another build is asked to reload, once; still old after it, it says the game is being updated.
 - **Progress is kept, and no room is deleted**, as albalaeff asked. A room is saved when a player takes a seat, every ten seconds of play and when the last one leaves. Then it waits, paused, with its climbers where they were, however long it takes. A player who leaves leaves their climber standing, not walking on alone.

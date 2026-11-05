@@ -53,6 +53,15 @@ On the [latest build](https://albalaeff.github.io/Everest-Game/):
 - **The slope in layers**, with the camera on the climber and three graphics levels, High, Medium and Low, on the [Graphics: …] button ([#19](https://github.com/albalaeff/Everest-Game/issues/19)).
 - **The zoom**: 10, 20, 50 or 100 m of slope from the top of the screen to the bottom ([#142](https://github.com/albalaeff/Everest-Game/issues/142); the controls in [Gameplay and controls](Gameplay-and-Controls#controls)). The camera glides to a new level in a quarter of a second, and the climber stays where they are on the screen. Far out, a climber is never drawn under 24 px tall, nor a rope, a ladder or the ground's edge under 1.5 px wide; above that, everything is true to scale. At 100 m the ground runs on past the section's ends, and the ice in front fades out between 20 and 50 m.
 - **The hazards are shown, never written** ([#24](https://github.com/albalaeff/Everest-Game/issues/24)): ice towers stand over a serac's stretch and loaded snow lies along an avalanche slope, so the player sees where not to linger; a hidden crevasse shows nothing. While one goes, its ice or snow comes down over the stretch and the picture shakes. The dead lie flat and dim.
+- **The camps are rows of tents** on their stretch of the ground, by shape and colour, with the altimeter beside them ([#26](https://github.com/albalaeff/Everest-Game/issues/26)): Base Camp's behind the climber at the start, Camp 1's at the top of the Icefall ([The route](The-Route#the-icefall-built-so-far)).
+- **The arrival at Camp 1** is a card over the slope, like the start's: the camp, the altimeter and the clock as the instruments read them, and how long the section took against the sources' hours, in English or Russian. [Continue] or Escape closes it, and the climb goes on behind it; the camp itself comes with [#53](https://github.com/albalaeff/Everest-Game/issues/53).
+
+  ```
+  Camp 1
+  5,880 m · 07:50
+  Base Camp to Camp 1: 4 h 50 min. Climbers take 3 to 7 hours the first time.
+  [Continue]
+  ```
 - **The instruments**, at the top of the screen in translucent panels ([#25](https://github.com/albalaeff/Everest-Game/issues/25)): the mountain's time, the altitude, and the oxygen bottle's gauge, its pressure in bar and the bottles left, or "Empty". The flow, in L/min, shows on the oxygen's control. Without WebGL they still run, on every frame.
 - **The self-check**, on Tab or [Check yourself]: the symptoms in words (out of breath, thirsty, hungry, sleepy, or none), the pulse oximeter's SpO2, and the fingers' colour, warm, pale or blue, read for now off the SpO2 (from 90%, from 80%, below). [Close] or Escape shuts it. How tired a climber is shows in how they move, not here.
 

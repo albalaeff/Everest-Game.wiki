@@ -23,12 +23,12 @@ The model's coefficients live in the [knowledge base](Realism-and-Sources), not 
 
 ## Built so far
 
-Three systems run in the climb on the [latest build](https://albalaeff.github.io/Everest-Game/), on the stand-in section, alone and in a room. In each step of the core they come in this order: the clock, oxygen, the body, the hazards, then the slope physics.
+Three systems run in the climb on the [latest build](https://albalaeff.github.io/Everest-Game/), on the Khumbu Icefall ([The route](The-Route#the-icefall-built-so-far)), alone and in a room. In each step of the core they come in this order: the clock, oxygen, the body, the hazards, then the slope physics.
 
 - **The body** ([#22](https://github.com/albalaeff/Everest-Game/issues/22)).
   - SpO2 is read off the altitude the body feels: the real one, less what each litre a minute of oxygen buys, far more at rest than on the move.
   - Fatigue grows on the move by the pace's effort, faster for thirst, hunger and lost sleep, and falls at rest, but not in the death zone without oxygen. Tired, then profoundly tired, when the climber can only rest-step, then exhausted, when they stop until they've rested.
-  - The body sets how fast each climber goes: the pace's speed, times the capacity the altitude leaves, times their mass over their mass and their pack's. At 5,000 m with a 10 kg pack a climber walks a little over half as fast as before the body came; Shift is the faster pace, C the rest step.
+  - The body sets how fast each climber goes: the pace's speed, times the capacity the altitude leaves, times their mass over their mass and their pack's. Shift is the faster pace, C the rest step. The speeds under it are the knowledge base's since [#26](https://github.com/albalaeff/Everest-Game/issues/26): 0.4 m/s on flat snow for a fresh climber at sea level, slower up and down steep ground and on ladders, so a climber at Base Camp with a 10 kg pack walks the flat at about 0.2 m/s, and a steady crossing of the Icefall takes 5.1 hours, the middle of the sources' 3–7.
   - Its numbers are `content/facts/body.json`'s: 20 facts from papers on PubMed Central, 15 coefficients each held by tests to the facts it's fitted to (the sections' hours, summit day's fatigue), and 7 questions for an expert.
   - Thirst, hunger and lost sleep only grow for now: drinking, eating and sleeping come with camp life ([#53](https://github.com/albalaeff/Everest-Game/issues/53)).
 - **Oxygen** ([#23](https://github.com/albalaeff/Everest-Game/issues/23)).
@@ -38,10 +38,14 @@ Three systems run in the climb on the [latest build](https://albalaeff.github.io
 - **Objective hazards** ([#24](https://github.com/albalaeff/Everest-Game/issues/24)).
   - A serac, an avalanche slope, a hidden crevasse or a cornice is a stretch of the ground that may go only while someone is under it. The chance is lowest in the cold of the night. The day's warmth raises it from 06:00 to a peak at 14:00, gone by 20:00, less under cloud; snow and wind raise it too. Until the weather comes ([#39](https://github.com/albalaeff/Everest-Game/issues/39)), the scenario sets it.
   - A serac cracks 15 mountain seconds before it comes down, about 1.3 s of play, and an avalanche roars 30 s before; a snow bridge or a cornice gives no warning. Whoever gets clear is spared.
-  - Each climber caught dies outright at the kind's odds, on a rope or off it: a serac 50% or 60%, an avalanche 30% or 40%, a snow bridge 0% or 50%, a cornice 5% or 90%. The rest are knocked down, and held by their rope if they're clipped. The dead lie where they come to rest; what follows a death is [#44](https://github.com/albalaeff/Everest-Game/issues/44)'s.
+  - Each climber caught dies outright at the kind's odds, on a rope or off it: a serac 50% or 60%, an avalanche 30% or 40%, a snow bridge 0% or 50%, a cornice 5% or 90%. The rest are knocked down the slope at 3 m/s, and held by their rope if they're clipped. The dead lie where they come to rest; what follows a death is [#44](https://github.com/albalaeff/Everest-Game/issues/44)'s.
   - The ice axe stops a slide in its first second or so: a click or tap just above the climber, or the gamepad's right trigger, while they're still on the ground, within 1.5 m of it and no faster than 5 m/s.
-  - The stand-in section has a serac, a hidden crevasse and an avalanche slope, all past where the climbers start; the Icefall's own come with [#26](https://github.com/albalaeff/Everest-Game/issues/26), and the ridge's cornices with [#35](https://github.com/albalaeff/Everest-Game/issues/35).
+  - The Icefall ([#26](https://github.com/albalaeff/Everest-Game/issues/26)) has hidden crevasses by the snow bridges each side of its first crevasse, seracs over the walls under the West Shoulder and under the hanging glacier near the top, at the heights of the 2014 and 2023 collapses, and a loaded slope before Camp 1. A crossing that sets off at 03:00 runs under half the risk of one from 10:00. The ridge's cornices come with [#35](https://github.com/albalaeff/Everest-Game/issues/35).
   - Its numbers are 33 coefficients in `content/facts/hazards.json`, fitted to the Icefall's and the ridge's facts, since no source read gives them. Three questions ask the guide how often each kind goes, what the weather changes, and what becomes of those caught.
+- **The slope's numbers** ([#26](https://github.com/albalaeff/Everest-Game/issues/26)), in `content/facts/technique.json`, in place of the stand-in section's made-up ones.
+  - Gravity and the snow's friction on a sliding climber are facts.
+  - The speeds and the chance of a slip, by steepness on the ground and on a ladder, the cowstail's reach (0.8 m), the hazards' knock and the ice axe's self-arrest are 13 coefficients, fitted to the Icefall's hours, its ladders and the Lhotse Face: a slip comes on about one crossing in five, a scare on the rope for a climber clipped in, the 2012 fall for one who isn't. A headless crossing in the tests holds them to the sources' hours.
+  - The guide's questions stand beside them: how fast climbers go and how often they slip by steepness, re-clipping, the ladders, the jumar and self-arrest.
 
 ## How the engine runs
 
