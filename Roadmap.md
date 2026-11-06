@@ -19,7 +19,7 @@ The plan has nine milestones in eight two-week iterations. It's a first plan: th
 
 A decision sits one iteration before the work that needs its answer ([Decisions and risks](Decisions-and-Risks)).
 
-## Where things stand (5 November 2026)
+## Where things stand (6 November 2026)
 
 - **Done:**
   - the knowledge base: its format, altitude medicine, the medical library, the South route, oxygen, weather, cold, time and crowds, the tours, prices and Nepal's rules, the accident chronicle, and the questions for an expert;
@@ -32,15 +32,16 @@ A decision sits one iteration before the work that needs its answer ([Decisions 
   - slope physics;
   - fixed ropes, cowstails, the jumar and ladders;
   - rendering: the slope in layers, the camera on the climber, the zoom from 10 to 100 m;
-  - the disclaimer, the beta mark, the clock, the altitude, the bottle's gauge and the self-check on screen;
+  - the graphics and animation, toward the visual target: the Khumbu's peaks behind the slope, the light by the mountain's clock, the weather's snow and spindrift, and a drawn climber who walks, rests, breathes and holds the rope;
+  - the disclaimer, the beta mark, the clock, the altitude, the bottle's gauge and the self-check on screen, in glass panels over the slope;
   - the design guidelines for what the player sees, hears and touches;
   - the room server on Cloudflare: rooms by code or link, the expedition stepped on the server for every player, and the climb kept, alone and in a room;
+  - the co-op test: CI plays a PC and a phone in one room, climbing the Icefall's first ladder together;
   - the Khumbu Icefall, Base Camp to Camp 1: its ladders, fixed ropes, seracs and crevasses, the camps' tents and the arrival at Camp 1, and the slope's numbers in the knowledge base.
 - **In progress:**
-  - the graphics and animation, toward the visual target ([#149](https://github.com/albalaeff/Everest-Game/issues/149));
   - more realism in the physics, the body and the dangers ([#145](https://github.com/albalaeff/Everest-Game/issues/145)).
 - **Next:**
-  - in this iteration, now that the Icefall is in: the co-op test from a PC and a phone ([#29](https://github.com/albalaeff/Everest-Game/issues/29)), and the prototype's playtest, which judges how the crossing feels ([#31](https://github.com/albalaeff/Everest-Game/issues/31));
+  - in this iteration, the prototype's playtest, which judges how the crossing feels, on PCs and phones, alone and in one room; it waits for people to play it ([#31](https://github.com/albalaeff/Everest-Game/issues/31));
   - after #145: speeds and effort from measurements ([#150](https://github.com/albalaeff/Everest-Game/issues/150)), and falls that hurt ([#151](https://github.com/albalaeff/Everest-Game/issues/151)).
 
 ## Following progress

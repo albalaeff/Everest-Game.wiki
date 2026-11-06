@@ -40,9 +40,11 @@ Each of Claude's milestone comments (the plan, the PR, CI's result, the closing)
 
 ## The agent manager
 
-`scripts/agent_manager.py` watches GitHub every two minutes and starts one agent per issue that needs doing, at most three at a time, each in its own git worktree. It merges a PR whose CI is green by itself. An issue blocked by `after:<n>` waits; one held for a person waits for their answer.
+`scripts/agent_manager.py` watches GitHub every two minutes and starts one agent per issue that needs doing, at most three at a time, each in its own git worktree. It merges a PR whose CI is green by itself. An issue blocked by `after:<n>` waits; one held for a person waits for their answer. An agent waiting on CI wakes when CI finishes, a rerun on the same commit too ([#160](https://github.com/albalaeff/Everest-Game/issues/160)).
 
 An agent's conversation is compacted at a quarter of its window, about 240K tokens, so a long run costs less. An agent that reads more than that to begin reads it all again after each compaction, until Claude Code stops it. The manager then puts `compact:50` on its issue, or `compact:100` after a run at 50%, and starts the next agent there; at 100% its log says to split the issue ([#152](https://github.com/albalaeff/Everest-Game/issues/152)).
+
+So that an agent needn't read it all again, it writes notes before a compaction, as a session writes its handoff ([#155](https://github.com/albalaeff/Everest-Game/issues/155)). Past 80% of where it compacts, a hook tells it to write `.agent-runs/notes.md` in its worktree: the plan, what's done and what's next, the decisions, and the facts taken from the files it read. Once Claude Code has compacted the conversation, another hook puts the notes back whole; a session gets its latest handoff back the same way. The notes are the run's alone: the manager deletes an earlier run's.
 
 ## The wiki
 

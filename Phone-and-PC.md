@@ -27,7 +27,7 @@ Open question: is a store listing needed, and when? ([#91](https://github.com/al
 - The server doesn't know or care which device a player uses: every device sends the same actions.
 - The server checks the game's version when a player joins, and asks an old one to reload, once: a page still old after it says the game is being updated. An installed PWA updates on its next launch.
 - No action depends on reaction speed, and pace comes from the body model, not from how fast a finger moves: the body sets each climber's speed on the slope, on every device alike ([Simulation](Simulation#built-so-far)).
-- Tests run the game on a PC, an emulated Android phone and an emulated iPhone. Before each release it's checked on a real iPhone and a real Android phone.
+- Tests run the game on a PC, an emulated Android phone and an emulated iPhone, and play a PC and a phone in one room, climbing the Icefall's first ladder together ([#29](https://github.com/albalaeff/Everest-Game/issues/29), [Co-op](Co-op#testing-and-hosting)). Before each release it's checked on a real iPhone and a real Android phone.
 
 Open question: should starting on a PC and carrying on on a phone use an account or a transfer code? ([#77](https://github.com/albalaeff/Everest-Game/issues/77))
 
