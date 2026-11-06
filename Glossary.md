@@ -35,6 +35,8 @@ The climbing, medical and route words used in the game and in this wiki, in plai
 | --- | --- |
 | Hypoxia | Too little oxygen reaching the body's tissues |
 | SpO2 | The share of the blood's haemoglobin that carries oxygen, as a pulse oximeter shows it |
+| VO2max | The most oxygen the body can take up in hard exercise, in millilitres a minute for each kilogram: a measure of aerobic fitness |
+| BMI | Body mass index: the weight in kilograms over the square of the height in metres |
 | AMS | Acute mountain sickness: headache, nausea, tiredness, poor sleep at altitude |
 | HACE | High-altitude cerebral edema: swelling of the brain. Life-threatening; needs descent at once |
 | HAPE | High-altitude pulmonary edema: fluid in the lungs. Life-threatening; needs descent and oxygen |

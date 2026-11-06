@@ -9,7 +9,7 @@ The plan has nine milestones in eight two-week iterations. It's a first plan: th
 | Iteration | Dates | Milestone | What it delivers | Check at the end |
 | --- | --- | --- | --- | --- |
 | 1 (now) | 31 Oct – 13 Nov 2026 | [1. Knowledge base](https://github.com/albalaeff/Everest-Game/milestone/1), [2. Prototype: Icefall](https://github.com/albalaeff/Everest-Game/milestone/2) | Facts with sources; walking, fixed ropes, ladders, fatigue and oxygen on the Icefall, played in one room from a PC and a phone | Re-clipping and fatigue feel plausible in playtests |
-| 2 | 14 – 27 Nov | [3. Vertical slice: summit push](https://github.com/albalaeff/Everest-Game/milestone/3) | South Col → summit → descent, solo and as a pair online | The push takes 60–90 min, and the turnaround decisions are clear |
+| 2 | 14 – 27 Nov | [3. Vertical slice: summit push](https://github.com/albalaeff/Everest-Game/milestone/3) | South Col → summit → descent, solo and as a pair online | The push takes 20–30 min, and the turnaround decisions are clear |
 | 3 | 28 Nov – 11 Dec | [4. Whole route](https://github.com/albalaeff/Everest-Game/milestone/4) | The trek, Base Camp, rotations, tour choice, gear, saves, the phone install | |
 | 4 | 12 – 25 Dec | [5. Training and real accidents](https://github.com/albalaeff/Everest-Game/milestone/5) | Training modules, "In real life" cards, debriefs, 15–20 scenarios | |
 | 5 | 26 Dec – 8 Jan 2027 | [6. Co-op and leader role](https://github.com/albalaeff/Everest-Game/milestone/6) | Up to 4 players by code, radio, the camp coordinator, the leader role | |
@@ -24,25 +24,28 @@ A decision sits one iteration before the work that needs its answer ([Decisions 
 - **Done:**
   - the knowledge base: its format, altitude medicine, the medical library, the South route, oxygen, weather, cold, time and crowds, the tours, prices and Nepal's rules, the accident chronicle, and the questions for an expert;
   - the game's TypeScript project with its CI and preview;
-  - the simulation core, and the game's scale: one ratio, 1:12, for the mountain's clock and the route;
+  - the simulation core, and the game's scale: the route drawn at 1:12, the mountain's clock 36 times faster than play, the climber three times as fast as in life, so each section keeps its real hours;
   - the body model: blood oxygen, fatigue and the pace, setting each climber's speed;
+  - Your climber: age, build, training, experience and health, said before every climb alone, setting the climber's fitness and their speed on ladders and ropes;
+  - speeds and effort from measurements: each step costs the energy measured for walking on its gradient, so uphill tires more than downhill, and a heavier pack slows and tires;
   - bottled oxygen: the bottles, the flow and the pressure gauge;
   - objective hazards by the hour and the weather, and the ice axe's self-arrest;
   - the input layer;
-  - slope physics;
+  - slope physics, on snow that rises and falls;
   - fixed ropes, cowstails, the jumar and ladders;
   - rendering: the slope in layers, the camera on the climber, the zoom from 10 to 100 m;
-  - the graphics and animation, toward the visual target: the Khumbu's peaks behind the slope, the light by the mountain's clock, the weather's snow and spindrift, and a drawn climber who walks, rests, breathes and holds the rope;
+  - the graphics and animation, toward the visual target: the Khumbu's peaks behind the slope, the light by the mountain's clock with the scene's navy night and dawn glow, the headlamp's soft beam, the weather's snow and spindrift, and a climber in their kit who walks, rests, breathes and holds the rope, drawn between the steps, the boots planted on the snow, with a rope that bends and sways and ladders that give;
   - the disclaimer, the beta mark, the clock, the altitude, the bottle's gauge and the self-check on screen, in glass panels over the slope;
   - the design guidelines for what the player sees, hears and touches;
   - the room server on Cloudflare: rooms by code or link, the expedition stepped on the server for every player, and the climb kept, alone and in a room;
   - the co-op test: CI plays a PC and a phone in one room, climbing the Icefall's first ladder together;
   - the Khumbu Icefall, Base Camp to Camp 1: its ladders, fixed ropes, seracs and crevasses, the camps' tents and the arrival at Camp 1, and the slope's numbers in the knowledge base.
 - **In progress:**
-  - more realism in the physics, the body and the dangers ([#145](https://github.com/albalaeff/Everest-Game/issues/145)).
+  - the final style: layers, peaks, sky and weather ([#86](https://github.com/albalaeff/Everest-Game/issues/86));
+  - the climber's gear, and the player's mark in a crowd ([#87](https://github.com/albalaeff/Everest-Game/issues/87)).
 - **Next:**
   - in this iteration, the prototype's playtest, which judges how the crossing feels, on PCs and phones, alone and in one room; it waits for people to play it ([#31](https://github.com/albalaeff/Everest-Game/issues/31));
-  - after #145: speeds and effort from measurements ([#150](https://github.com/albalaeff/Everest-Game/issues/150)), and falls that hurt ([#151](https://github.com/albalaeff/Everest-Game/issues/151)).
+  - falls that hurt, and slips by the climber's state, postponed for now ([#151](https://github.com/albalaeff/Everest-Game/issues/151)).
 
 ## Following progress
 

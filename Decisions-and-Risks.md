@@ -22,6 +22,9 @@ The live list is the board's [Decisions](https://github.com/users/albalaeff/proj
 - **Phone and PC are one game.** A web game for every device, installable on a phone as a PWA; phones and PCs share rooms. A store app wrapping the same code may come later ([Phone and PC](Phone-and-PC)).
 - **The room server runs on Cloudflare** Workers and Durable Objects, on the author's free account, built in [#28](https://github.com/albalaeff/Everest-Game/issues/28). WebRTC is the fallback ([Co-op](Co-op)).
 - **Progress is kept, alone and in a room, and no room is deleted**, paused or not: climbers stay where they were when their players left. The room's code shows only on joining, not during the climb (albalaeff, on [#28](https://github.com/albalaeff/Everest-Game/issues/28)).
+- **Who you are sets how you climb.** Before every new expedition the player says who is climbing, prefilled with the last answers, under [Keep these answers] and [Edit climber]. Sex is asked with [Prefer not to say] as the default, and enters only the fitness estimate, never the odds of a summit or a death. A room keeps its default bodies until everyone starts together at Ready (albalaeff, on [#145](https://github.com/albalaeff/Everest-Game/issues/145)).
+- **The climber three times as fast as in life**, with the mountain's clock, so every section keeps its real hours and what they cost the body, and the expedition takes about two hours (albalaeff, on [#167](https://github.com/albalaeff/Everest-Game/issues/167)).
+- **The snow's unevenness counts:** the climbers walk on its hummocks, not only see them (albalaeff, on [#168](https://github.com/albalaeff/Everest-Game/issues/168)).
 - **Development starts with the riskiest part**: the Icefall prototype, then the summit push, then the whole route ([Roadmap](Roadmap)).
 
 ## Risks

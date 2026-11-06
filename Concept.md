@@ -14,7 +14,7 @@ A simulator-trainer for climbing Everest by the South route, from Nepal. The aim
 | Training | Full, for everyone; experienced climbers skip the theory by a test, but not the controls |
 | Real accidents | All real accidents, including the most recent, plus fictional scenarios |
 | Route | South route, from Nepal |
-| Length | One expedition takes 5–7 hours, possibly up to 10 |
+| Length | One expedition takes about 2 hours, possibly up to 3½ |
 | Platform | One game in the browser, on PC and phone; installable on a phone's home screen; phones and PCs play together |
 | Graphics | Silhouettes and gradients |
 | Language | Russian and English |

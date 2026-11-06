@@ -56,6 +56,11 @@ Everything medical in the game rests on eleven open sources, each read in full o
   - UV light rises 4% per 300 m, and snow reflects 80% of it: snow blindness comes in minutes.
   - Frostbite is a risk below 0 °C. A frozen part must never thaw and freeze again, and it's rewarmed at 37–39 °C.
 - **The death zone:** above 8,000 m nobody acclimatizes, and many deaths come from poor decisions.
+- **Before the climb, the guide's warnings** ([#145](https://github.com/albalaeff/Everest-Game/issues/145)): on Your climber, the answers on illness and health get the CDC Yellow Book's word ([Gameplay and controls](Gameplay-and-Controls#your-climber)).
+  - HAPE or HACE before puts a climber at high risk of altitude illness, moderate to severe AMS at medium risk.
+  - Well-controlled asthma, mild COPD and diabetes likely add no risk; heart disease, moderate COPD and severe sleep apnoea need caution and a doctor who knows altitude; poorly controlled asthma, a heart attack or a stroke in the last 90 days, and class 3 obesity rule going high out.
+  - With diabetes, altitude illness can bring on ketoacidosis, and not every glucometer reads true up high; with severe sleep apnoea, a climber goes high only with their CPAP and oxygen.
+  - None of it changes the body yet: that comes with altitude illness in the game ([#37](https://github.com/albalaeff/Everest-Game/issues/37)).
 
 ## Questions for the doctor
 
