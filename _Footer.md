@@ -1,1 +1,1 @@
-_Summarized from [spec.md](https://github.com/albalaeff/Everest-Game/blob/develop/spec.md) and the repository on 6 November 2026. Where this wiki and spec.md differ, spec.md is right. The game trains knowledge and decisions; it replaces no mountaineering course, instructor or doctor._
+_Summarized from [spec.md](https://github.com/albalaeff/Everest-Game/blob/develop/spec.md) and the repository on 16 November 2026. Where this wiki and spec.md differ, spec.md is right. The game trains knowledge and decisions; it replaces no mountaineering course, instructor or doctor._
