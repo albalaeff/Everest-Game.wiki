@@ -18,9 +18,14 @@ The climbing, medical and route words used in the game and in this wiki, in plai
 | Cowstail | A short sling with a carabiner from the harness; with two, one is always clipped in |
 | Jumar | A rope clamp that slides up a fixed rope and locks under load |
 | Crampons | Metal spikes strapped to the boots for walking on ice and hard snow |
+| Front points | The two spikes at the front of a crampon, kicked into steep ice |
 | Ice axe | A climber's axe, for balance and holding on steep ice |
+| Ice tool | A short axe with a curved shaft and pick, for climbing steep ice; climbers swing two |
 | Self-arrest | Stopping your own slide on snow or ice by digging in the ice axe, which works only in the first moments |
 | Crevasse | A deep crack in a glacier; on the Icefall it's often crossed by an aluminium ladder |
+| Lashed ladder | Aluminium ladders tied end to end to span a wide crevasse or a tall wall; it bends and twists |
+| Crux | The hardest stretch of a climb |
+| Rappel | Lowering yourself down a rope, as climbers come down the fixed lines |
 | Serac | A block or tower of glacier ice that can collapse without warning |
 | Cornice | An overhang of snow on the edge of a ridge, which can break off |
 | Jet stream | The fast high-altitude wind; when it sits on the summit, nobody can climb |
@@ -50,6 +55,9 @@ The climbing, medical and route words used in the game and in this wiki, in plai
 | Lukla | The mountain airstrip where the trek begins |
 | Base Camp | The expedition's home under the Icefall, at 5,364 m |
 | Khumbu Icefall | The broken, moving glacier above Base Camp, one of the most dangerous sections of the route |
+| Popcorn | The jumble of broken ice low in the Icefall, above Base Camp |
+| Football Field | The flatter stretch about halfway up the Icefall, at about 5,700 m |
+| Icefall Doctors | The Sherpa team that fixes the route through the Icefall each season, its ladders and ropes, and keeps it open |
 | Western Cwm | A long, high glacier valley between Camp 1 and Camp 2 ("cwm" is said "koom") |
 | Lhotse Face | The steep ice wall from Camp 2 up to Camp 3 |
 | South Col | The saddle between Everest and Lhotse; the last camp, Camp 4 |
@@ -62,6 +70,9 @@ The climbing, medical and route words used in the game and in this wiki, in plai
 | Term | Meaning |
 | --- | --- |
 | Sherpa | A people of the Khumbu region; on Everest, also the Nepali high-altitude workers who fix ropes, carry loads and guide |
+| Chomolungma | The Tibetan and Sherpa name for Everest; Miyolangsangma is the goddess Sherpas believe lives on it |
+| Puja | The Buddhist ceremony at Base Camp before the climb, with prayers and juniper smoke, asking the mountain for safe passage |
+| Bistari, jam jam | "Slowly" and "let's go", in Nepali, as Sherpas say them on the route |
 | IFMGA guide | A mountain guide certified by the International Federation of Mountain Guides Associations |
 | Operator | The company that runs an expedition and sells its tours |
 | Client | A paying member of a commercial expedition |
