@@ -35,6 +35,8 @@ Since [#28](https://github.com/albalaeff/Everest-Game/issues/28), two players on
 - **What goes wrong is said** at the top of the screen: a connection lost, tried again every two seconds; a room that doesn't exist, or is full, with [Back] to the start.
 - **The version at the door.** A page of another build is asked to reload, once; still old after it, it says the game is being updated.
 - **Progress is kept, and no room is deleted**, as albalaeff asked. A room is saved when a player takes a seat, every ten seconds of play and when the last one leaves. Then it waits, paused, with its climbers where they were, however long it takes. A player who leaves leaves their climber standing, not walking on alone.
+- **Pemba guides the team** ([#212](https://github.com/albalaeff/Everest-Game/issues/212)): one Sherpa for the room, who waits for the last of the team past the seracs and goes behind a player who goes ahead. A room seats nobody on him: every browser works his moves out from the players' ([Gameplay and controls](Gameplay-and-Controls#pemba)).
+- **Teammates on the rope**: a player at the lip above holds F or [Pull out] to haul out a teammate hanging on the rope ([#209](https://github.com/albalaeff/Everest-Game/issues/209)); passing someone on their rope can jolt them ([#197](https://github.com/albalaeff/Everest-Game/issues/197)); and a fallen ladder takes two, one at either lip, holding F together, to haul it back ([#228](https://github.com/albalaeff/Everest-Game/issues/228)).
 
 ## What co-op adds to training
 
