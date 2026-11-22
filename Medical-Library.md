@@ -1,6 +1,6 @@
 # Medical library
 
-Everything medical in the game rests on eleven open sources, each read in full on 3 November 2026: altitude illness, the body at altitude, cold injuries, the eyes and the first-aid kit. Every `medicine` record of the knowledge base cites one of them, and CI fails on a record that cites anything else, or on a source that no record cites ([#130](https://github.com/albalaeff/Everest-Game/issues/130)). Nothing here is medical advice: the game trains decisions, and gives no doses.
+Everything medical in the game rests on fifteen open sources: eleven read in full on 3 November 2026, on altitude illness, the body at altitude, cold injuries, the eyes and the first-aid kit, and four on falls and their first aid, read on 17 November 2026 for injuries and the rescue ([#241](https://github.com/albalaeff/Everest-Game/issues/241)). Every `medicine` record of the knowledge base cites one of them, and CI fails on a record that cites anything else, or on a source that no record cites ([#130](https://github.com/albalaeff/Everest-Game/issues/130)). Nothing here is medical advice: the game trains decisions, and gives no doses.
 
 ## The sources
 
@@ -17,6 +17,10 @@ Everything medical in the game rests on eleven open sources, each read in full o
 | [UIAA MedCom No 22a: Drug Use and Misuse](https://www.theuiaa.org/documents/mountainmedicine/English_UIAA-MedCom-Rec-No-22a-Drug-misuse-2014-V1-2.pdf) | 2014 | Summit-day drugs on Everest, what each risks, what doesn't work |
 | [Medex: Travel at High Altitude](https://medex.org.uk/medex_book/Book%20update%20June%202011/English/TravelSafeHighv27A4.pdf) | 2008 | Symptoms in plain words, what to do, real cases for training |
 | [Wikipedia: Death zone](https://en.wikipedia.org/wiki/Death_zone) | — | Background on the death zone only |
+| [Nau et al. 2021, Falls from Great Heights](https://doi.org/10.3390/jcm10112307) | 2021 | Which bones and organs a fall injures by its height, and that the surface and the body's position decide it: the landings that injure are fitted to it. Nothing on treatment |
+| [Amadasi et al. 2025, Injury pattern of feet and lower limbs in a feet-first fall from height](https://doi.org/10.1007/s12024-025-00939-3) | 2025 | What a landing on the feet breaks, and why: which limb a landing hurts |
+| [WMS Magazine: Tourniquet Replacement](https://wms.imiscloud.com/magazine/1424/Tourniquet-Replacement/default.aspx) | 2024 | When a tourniquet is used in the field, where it goes, how long it stays on, and the cold: the first aid of a limb that bleeds |
+| [NOLS: 7 Materials That Can Be Used To Improvise a Splint](https://www.nols.edu/?p=745352) | 2016 | What a splint has to be in the backcountry, and what it's improvised from: the first aid of a fracture |
 
 ## How they rank
 
@@ -56,6 +60,9 @@ Everything medical in the game rests on eleven open sources, each read in full o
   - UV light rises 4% per 300 m, and snow reflects 80% of it: snow blindness comes in minutes.
   - Frostbite is a risk below 0 °C. A frozen part must never thaw and freeze again, and it's rewarmed at 37–39 °C.
 - **The death zone:** above 8,000 m nobody acclimatizes, and many deaths come from poor decisions.
+- **Falls and their first aid** ([#241](https://github.com/albalaeff/Everest-Game/issues/241), [Gameplay and controls](Gameplay-and-Controls#injury-and-rescue)):
+  - A hard landing can sprain, break a bone or break it through the skin, by its speed and by how the body comes down: mostly a leg feet first, an arm against a face. The landing speeds are coefficients fitted to Nau et al. 2021.
+  - A limb that bleeds gets a tourniquet first, then the splint; a sprain a wrap. A casualty isn't moved before their fracture is treated. The first-aid kit, a tourniquet, a splint and dressings, treats one casualty.
 - **Before the climb, the guide's warnings** ([#145](https://github.com/albalaeff/Everest-Game/issues/145)): on Your climber, the answers on illness and health get the CDC Yellow Book's word ([Gameplay and controls](Gameplay-and-Controls#your-climber)).
   - HAPE or HACE before puts a climber at high risk of altitude illness, moderate to severe AMS at medium risk.
   - Well-controlled asthma, mild COPD and diabetes likely add no risk; heart disease, moderate COPD and severe sleep apnoea need caution and a doctor who knows altitude; poorly controlled asthma, a heart attack or a stroke in the last 90 days, and class 3 obesity rule going high out.
@@ -69,7 +76,7 @@ No source in the library answers these. They wait for the doctor's review ([#93]
 - How fast does the Lake Louise score climb, hour by hour, above the altitude a climber is acclimatized to?
 - How long can a climber with HACE at 8,000 m still walk down with help?
 - Is a hyperbaric bag used at all at the South Col, above the UIAA's practical limit?
-- How long do fingers take to freeze at −30 °C in a 50 km/h wind at 8,000 m?
+- How long do fingers take to freeze at −30 °C in a 50 km/h wind at 8,000 m? The game now freezes them by Canada's times for bare skin, 40 times slower in mittens, a fitted figure ([#272](https://github.com/albalaeff/Everest-Game/issues/272), [Simulation](Simulation#built-so-far)).
 
 ## In the repository
 
