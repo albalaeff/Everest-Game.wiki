@@ -48,9 +48,10 @@ So that an agent needn't read it all again, it writes notes before a compaction,
 
 ## The wiki
 
-The agent manager keeps this wiki up to date with `develop` ([#126](https://github.com/albalaeff/Everest-Game/issues/126)).
+A wiki agent keeps this wiki up to date with `develop` ([#126](https://github.com/albalaeff/Everest-Game/issues/126)).
 
-- **When.** Every 6 hours its watcher looks for PRs merged into `develop` since the wiki was last brought up to date, chores and releases aside. One run covers all of them.
+- **When.** Every 6 hours the agent manager's watcher looks for PRs merged into `develop` since the wiki was last brought up to date, chores and releases aside. One run covers all of them.
+- **With no manager.** Where no manager runs, `uv run python scripts/agent_manager.py wiki` does the same once, then ends, saying what it pushed ([#295](https://github.com/albalaeff/Everest-Game/issues/295)). It takes no issue and holds no manager's lock, so the sessions' watchers go on; while a manager runs, it leaves the wiki to it. On albalaeff's PC, a scheduled task of the Claude app runs it every morning from a checkout of its own on `develop`, its agent on Opus with high effort; cron or Task Scheduler can do the same elsewhere.
 - **How.** An agent reads those PRs and their issues' closing comments, and updates the pages they touch, the "where it stands" dates and the [Changelog](Changelog). The manager commits the pages and pushes them straight to the wiki, with no review: the wiki's history undoes any edit.
 - **Where it starts.** Each commit names the last `develop` commit it covers, in a `Develop: <sha>` trailer, and the next run starts from there. A person's own edit to the wiki is kept, and moves nothing.
 
@@ -61,4 +62,4 @@ The agent manager keeps this wiki up to date with `develop` ([#126](https://gith
 - [docs/conventions.md](https://github.com/albalaeff/Everest-Game/blob/develop/docs/conventions.md): the Git workflow, modules, tests and the definition of done.
 - [docs/guidelines.md](https://github.com/albalaeff/Everest-Game/blob/develop/docs/guidelines.md): the design guidelines every change to what the player sees, hears or touches follows ([Graphics, sound and interface](Graphics-Sound-Interface#design-guidelines)).
 - [docs/developer-setup.md](https://github.com/albalaeff/Everest-Game/blob/develop/docs/developer-setup.md): a new machine, from scratch.
-- [README → Agents](https://github.com/albalaeff/Everest-Game/blob/develop/README.md#agents): running the agent manager.
+- [README → Agents](https://github.com/albalaeff/Everest-Game/blob/develop/README.md#agents): running the agent manager, and the wiki with no manager.
