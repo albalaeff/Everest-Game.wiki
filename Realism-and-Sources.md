@@ -16,7 +16,7 @@ Every number, mechanic and piece of advice in the game comes from an open source
 
 ## The knowledge base
 
-The records are JSON files in [`content/facts/`](https://github.com/albalaeff/Everest-Game/tree/develop/content/facts), one per area. CI checks every record: one without a source or a check date can't be merged.
+The records are JSON files in [`content/facts/`](https://github.com/albalaeff/Everest-Game/tree/main/content/facts), one per area. CI checks every record: one without a source or a check date can't be merged.
 
 - **A fact** is what the sources say. It has one version when they agree, or one per source when they don't. Each version has a value or a range with a unit, the source's title and link, and the day someone checked it.
 - **An estimate:** a version whose source estimates its number rather than listing or measuring it, as with the prices of Nepalese operators, who mostly publish none, is marked as one. The experts' lists say so, and the game will wherever it shows the number.
@@ -25,7 +25,7 @@ The records are JSON files in [`content/facts/`](https://github.com/albalaeff/Ev
 - **Status:** each record is `source only` until an expert reviews it, then `expert-reviewed`. The game tells the player which.
 - **What never goes in:** a dose (CI refuses a number in mg, µg, g, mL or IU, alone or per something, as in mg/kg), a number no source or fit supports (that becomes a question for an expert), anything about the real dead beyond facts and a source.
 
-On 22 November 2026 the base holds 1,080 records, among them 160 on medicine, 6 on acclimatization, 46 on the route, 27 on oxygen, 84 on the weather, 49 on the cold, 31 on time, 15 on crowds, 60 on the body, 53 on the objective hazards, 97 on technique, the slope's numbers among them, 56 on gear, 13 on the Sherpas' life, 6 on the mountain's history, 12 on the tours, 5 on Nepal's rules, and the accident chronicle's 349 deaths, its two totals and 9 accidents. Every medicine record cites the [Medical library](Medical-Library), and CI checks that too. The page and the room server read the same records. The areas filled so far:
+On 22 November 2026 the base holds 1,104 records, among them 160 on medicine, 6 on acclimatization, 46 on the route, 27 on oxygen, 84 on the weather, 49 on the cold, 31 on time, 15 on crowds, 76 on the body, 53 on the objective hazards, 101 on technique, the slope's numbers among them, 60 on gear, 13 on the Sherpas' life, 6 on the mountain's history, 12 on the tours, 5 on Nepal's rules, and the accident chronicle's 349 deaths, its two totals and 9 accidents. Every medicine record cites the [Medical library](Medical-Library), and CI checks that too. The page and the room server read the same records. The areas filled so far:
 
 | Area | Issue |
 | --- | --- |
@@ -50,11 +50,15 @@ On 22 November 2026 the base holds 1,080 records, among them 160 on medicine, 6 
 | Injuries, first aid and the rescue | [#241](https://github.com/albalaeff/Everest-Game/issues/241), done: 41 records in `medicine.json`, `technique.json`, `sherpas.json` and `gear.json`, the landings that injure by their speed and by how the body comes down, the tourniquet, the splint, the kits and the haul, and four new sources in the medical library ([Gameplay and controls](Gameplay-and-Controls#injury-and-rescue), [Medical library](Medical-Library)) |
 | The devices, the air and the wind chill | [#260](https://github.com/albalaeff/Everest-Game/issues/260), done: the radios, satellite trackers and their SOS, the RECCO reflector Nepal requires since 2024, GPS watches and their limits, weather meters and batteries in the cold, in `gear.json` and `rules.json`; Base Camp's weather station by the hour, the spring lapse rate and the measured winds, in `weather.json`; Canada's wind chill index and its risk bands, in `cold.json`. The question for an expert on the Icefall's winds is gone ([Gameplay and controls](Gameplay-and-Controls#the-devices)) |
 | The weather, the forecasts and the cold | [#272](https://github.com/albalaeff/Everest-Game/issues/272), done: 41 weather records, 26 cold and 2 gear, from the WMS 2019 hypothermia guideline, the AAFP, the MSD Manual, Perry et al. 2020, NOAA NESDIS, Penn State, Scientific American 2016, ExplorersWeb 2019, Arnette 2017 and Garmin's manual: the Khumbu's spring days, how often forecasts are right, hypothermia's stages and frostbite's times; fitted coefficients, how fast a dressed climber cools and how warm a tent is among them, and four questions for an expert ([Simulation](Simulation#built-so-far)) |
+| The devices' layouts | [#284](https://github.com/albalaeff/Everest-Game/issues/284), done: where the screen and buttons are on the real radio, GPS watch, weather meter and satellite messenger the game draws, 4 facts in `gear.json` (`gear.radio-handheld`, `gear.watch-buttons`, `gear.wind-meter-layout`, `gear.messenger-layout`) ([Gameplay and controls](Gameplay-and-Controls#the-devices)) |
+| Ladders down and two on one | [#256](https://github.com/albalaeff/Everest-Game/issues/256), done: 5 technique records, firefighters slower down a ladder than up it (Simeonov et al. 2020) and a metre down costing less (Kamon 1970, Barron et al. 2017), one climber on a ladder at a time, the ladder that slid in on 9 May 2018, and the chance it slides under two, a guess for an expert; the fitted speed down gone ([Gameplay and controls](Gameplay-and-Controls#on-the-icefall)) |
+| The taller steps of ice | [#290](https://github.com/albalaeff/Everest-Game/issues/290), done: the speeds on the tools and down the ropes and the slips on ice refitted, 4 coefficients, so the crossings keep their hours and their falls ([The route](The-Route#the-icefall-built-so-far)) |
+| The legs' bones and joints | [#285](https://github.com/albalaeff/Everest-Game/issues/285), done: 16 body facts, the thigh, the shin, the ankle's height and the foot from ANSUR II's men, and the hip's, knee's and ankle's healthy ranges from the CDC's joint study and Roaas & Andersson (1982), behind the tent person's legs ([Graphics, sound and interface](Graphics-Sound-Interface#built-so-far)) |
 
-The format in full: [docs/conventions/knowledge-base.md](https://github.com/albalaeff/Everest-Game/blob/develop/docs/conventions/knowledge-base.md).
+The format in full: [docs/conventions/knowledge-base.md](https://github.com/albalaeff/Everest-Game/blob/main/docs/conventions/knowledge-base.md).
 
 ## Sources
 
-The spec lists every source, grouped as medicine, statistics and seasons, route, weather and oxygen, prices and rules, co-op, and phone: [spec.md → Sources](https://github.com/albalaeff/Everest-Game/blob/develop/spec.md#sources).
+The spec lists every source, grouped as medicine, statistics and seasons, route, weather and oxygen, prices and rules, co-op, and phone: [spec.md → Sources](https://github.com/albalaeff/Everest-Game/blob/main/spec.md#sources).
 
-Source: [spec.md → Realism and accuracy principles](https://github.com/albalaeff/Everest-Game/blob/develop/spec.md#realism-and-accuracy-principles).
+Source: [spec.md → Realism and accuracy principles](https://github.com/albalaeff/Everest-Game/blob/main/spec.md#realism-and-accuracy-principles).

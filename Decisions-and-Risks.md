@@ -40,4 +40,4 @@ The live list is the board's [Decisions](https://github.com/users/albalaeff/proj
 | Disconnections in co-op | A player drops out mid-route and the expedition breaks for everyone | The simulation runs on the server; rejoining with the same code; an AI takes an abandoned climber to the nearest camp |
 | The phone as a second-class platform | A weak phone slows down, small buttons make re-clipping fiddly, phone players fall behind | The phone from the first prototype; a quality setting; touch controls checked on real phones; nothing depends on reaction speed |
 
-Source: [spec.md → Open questions and risks](https://github.com/albalaeff/Everest-Game/blob/develop/spec.md#open-questions-and-risks).
+Source: [spec.md → Open questions and risks](https://github.com/albalaeff/Everest-Game/blob/main/spec.md#open-questions-and-risks).

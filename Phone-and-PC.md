@@ -31,4 +31,4 @@ Open question: is a store listing needed, and when? ([#91](https://github.com/al
 
 Open question: should starting on a PC and carrying on on a phone use an account or a transfer code? ([#77](https://github.com/albalaeff/Everest-Game/issues/77))
 
-Source: [spec.md → Phone and PC](https://github.com/albalaeff/Everest-Game/blob/develop/spec.md#phone-and-pc).
+Source: [spec.md → Phone and PC](https://github.com/albalaeff/Everest-Game/blob/main/spec.md#phone-and-pc).

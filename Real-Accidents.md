@@ -40,4 +40,4 @@ Built in [#14](https://github.com/albalaeff/Everest-Game/issues/14): every state
 - The debrief looks for the chain of decisions and conditions, not for someone to blame.
 - Where sources disagree, both versions are shown.
 
-Source: [spec.md → Real accidents as training scenarios](https://github.com/albalaeff/Everest-Game/blob/develop/spec.md#real-accidents-as-training-scenarios).
+Source: [spec.md → Real accidents as training scenarios](https://github.com/albalaeff/Everest-Game/blob/main/spec.md#real-accidents-as-training-scenarios).

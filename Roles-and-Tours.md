@@ -31,4 +31,4 @@ The link between price and safety is statistical, not strict. According to Arnet
 
 Open question: is the tour chosen freely, or does the player save up for an expensive one? ([#49](https://github.com/albalaeff/Everest-Game/issues/49))
 
-Source: [spec.md → Roles and tours](https://github.com/albalaeff/Everest-Game/blob/develop/spec.md#roles-and-tours).
+Source: [spec.md → Roles and tours](https://github.com/albalaeff/Everest-Game/blob/main/spec.md#roles-and-tours).

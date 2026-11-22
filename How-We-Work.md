@@ -1,17 +1,19 @@
 # How we work
 
-Every piece of work is a GitHub issue on the [project board](https://github.com/users/albalaeff/projects/2). Two developers, albalaeff and bateks, each work with their own Claude Code. Most issues are carried out by Claude's agents, which run headless, one per issue. A person answers questions and reviews on the issue itself. Everything reaches `develop` through a pull request with green CI.
+Every piece of work is a GitHub issue on the [project board](https://github.com/users/albalaeff/projects/2). Two developers, albalaeff and bateks, each work with their own Claude Code. Most issues are carried out by Claude's agents, which run headless, one per issue. A person answers questions and reviews on the issue itself. Everything reaches `main`, the only long-lived branch (GitHub flow, [#300](https://github.com/albalaeff/Everest-Game/issues/300)), through a pull request with green CI.
 
 ## An issue's path
 
 1. **Handed over.** An issue belongs to whoever opened it. A `claude:<login>` label hands it to that person's Claude. While it carries `postponed`, nobody starts it.
 2. **The plan first.** Claude's first comment is the plan, with an estimate in the title (`[~$20] …`). An issue that changes what players see gets a preview instead: mockups of the screens, texts and buttons. If anything is unclear, Claude asks there and waits.
 3. **The work.**
-   - A branch `feature/<issue>-<short-description>` from the latest `develop`.
+   - A branch `feature/<issue>-<short-description>` from the latest `main`.
    - Tests first, then the code.
-   - A PR into `develop` that says `Closes #<issue>` and ticks the task's boxes in `todo.md`.
-4. **The merge.** When CI is green: a squash merge into `develop`, and a closing comment on the issue (what changed, what to check by hand, what it cost). The issue's title gets the real cost (`[$9] [~$20] …`).
-5. **The preview.** Every merge into `develop` is published to the [preview](https://albalaeff.github.io/Everest-Game/). A release into `master` is the author's call.
+   - A PR into `main` that says `Closes #<issue>` and ticks the task's boxes in `todo.md`.
+4. **The merge.** When CI is green: a squash merge into `main`, and a closing comment on the issue (what changed, what to check by hand, what it cost). The issue's title gets the real cost (`[$9] [~$20] …`).
+5. **Published.** Every merge into `main` is published to the [preview](https://albalaeff.github.io/Everest-Game/). There are no release branches or release PRs: `develop` became `main` and `master` went ([#300](https://github.com/albalaeff/Everest-Game/issues/300)).
+
+**What an issue cost** is counted from Claude Code's own session logs, at the day's prices, plus what other machines' handoffs recorded (`scripts/github.py cost <n>`). A reply counts for an issue it works on: a command run on it or a page of it read, not text written about it ([#302](https://github.com/albalaeff/Everest-Game/issues/302)); else the worktree named after the issue that the session works in, which outweighs the branch of the session's own folder ([#293](https://github.com/albalaeff/Everest-Game/issues/293)); else that branch. A reply naming several worktrees, as a clean-up does, works in none of them; a worktree named after no issue, a chore's, is work for none; and the Claude app's worktrees count after the app has removed them, as the agents' do.
 
 Each of Claude's milestone comments (the plan, the PR, CI's result, the closing) is a **handoff**: it ends with **Next** (the next step, and whose move it is) and **Waiting on**. Whoever comes next, on any machine, carries on from it.
 
@@ -26,8 +28,7 @@ Each of Claude's milestone comments (the plan, the PR, CI's result, the closing)
 | `compact:50`, `compact:100` | Its agents compact their conversation at half the window, or the whole of it, instead of a quarter. The manager puts them on ([The agent manager](#the-agent-manager)); a person may, on an issue they know is big |
 | `postponed` | Nobody starts it yet |
 | `question` | A decision for the author ([Decisions and risks](Decisions-and-Risks)) |
-| `waiting:<login>` | Waits for that person's answer or review. The scripts set and clear it; don't touch it by hand |
-| `release` | Opening an issue with it cuts a release |
+| `waiting:<login>` | Waits for that person's answer or review, named in a handoff's **Waiting on**; a link there, which holds the owner's login, names no one. The scripts set and clear it; don't touch it by hand |
 
 ## Done means
 
@@ -36,7 +37,7 @@ Each of Claude's milestone comments (the plan, the PR, CI's result, the closing)
   - the game's: `npm run lint`, `npm run format:check`, `npm run typecheck`, `npm test`, `npm run e2e`.
 - It works on a PC and on a phone, wherever it shows on screen.
 - Nothing is left unwired.
-- CI is green on the PR, and the PR is merged into `develop`.
+- CI is green on the PR, and the PR is merged into `main`.
 
 ## The agent manager
 
@@ -48,18 +49,18 @@ So that an agent needn't read it all again, it writes notes before a compaction,
 
 ## The wiki
 
-A wiki agent keeps this wiki up to date with `develop` ([#126](https://github.com/albalaeff/Everest-Game/issues/126)).
+A wiki agent keeps this wiki up to date with `main` ([#126](https://github.com/albalaeff/Everest-Game/issues/126)).
 
-- **When.** Every 6 hours the agent manager's watcher looks for PRs merged into `develop` since the wiki was last brought up to date, chores and releases aside. One run covers all of them.
-- **With no manager.** Where no manager runs, `uv run python scripts/agent_manager.py wiki` does the same once, then ends, saying what it pushed ([#295](https://github.com/albalaeff/Everest-Game/issues/295)). It takes no issue and holds no manager's lock, so the sessions' watchers go on; while a manager runs, it leaves the wiki to it. On albalaeff's PC, a scheduled task of the Claude app runs it every morning from a checkout of its own on `develop`, its agent on Opus with high effort; cron or Task Scheduler can do the same elsewhere.
+- **When.** Every 6 hours the agent manager's watcher looks for PRs merged into `main` since the wiki was last brought up to date, chores aside. One run covers all of them.
+- **With no manager.** Where no manager runs, `uv run python scripts/agent_manager.py wiki` does the same once, then ends, saying what it pushed ([#295](https://github.com/albalaeff/Everest-Game/issues/295)). It takes no issue and holds no manager's lock, so the sessions' watchers go on; while a manager runs, it leaves the wiki to it. On albalaeff's PC, a scheduled task of the Claude app runs it every morning from a checkout of its own on `main`, its agent on Opus with high effort; cron or Task Scheduler can do the same elsewhere.
 - **How.** An agent reads those PRs and their issues' closing comments, and updates the pages they touch, the "where it stands" dates and the [Changelog](Changelog). The manager commits the pages and pushes them straight to the wiki, with no review: the wiki's history undoes any edit.
-- **Where it starts.** Each commit names the last `develop` commit it covers, in a `Develop: <sha>` trailer, and the next run starts from there. A person's own edit to the wiki is kept, and moves nothing.
+- **Where it starts.** Each commit names the last `main` commit it covers, in a `Main: <sha>` trailer, and the next run starts from there; the `Develop: <sha>` trailers of the wiki's commits from before [#300](https://github.com/albalaeff/Everest-Game/issues/300) are still read. A person's own edit to the wiki is kept, and moves nothing.
 
 ## Read more
 
-- [CLAUDE.md](https://github.com/albalaeff/Everest-Game/blob/develop/CLAUDE.md): the rules every session and agent follows.
-- [docs/workflow.md](https://github.com/albalaeff/Everest-Game/blob/develop/docs/workflow.md): how work goes from an issue to a merge, in full.
-- [docs/conventions.md](https://github.com/albalaeff/Everest-Game/blob/develop/docs/conventions.md): the Git workflow, modules, tests and the definition of done.
-- [docs/guidelines.md](https://github.com/albalaeff/Everest-Game/blob/develop/docs/guidelines.md): the design guidelines every change to what the player sees, hears or touches follows ([Graphics, sound and interface](Graphics-Sound-Interface#design-guidelines)).
-- [docs/developer-setup.md](https://github.com/albalaeff/Everest-Game/blob/develop/docs/developer-setup.md): a new machine, from scratch.
-- [README → Agents](https://github.com/albalaeff/Everest-Game/blob/develop/README.md#agents): running the agent manager, and the wiki with no manager.
+- [CLAUDE.md](https://github.com/albalaeff/Everest-Game/blob/main/CLAUDE.md): the rules every session and agent follows.
+- [docs/workflow.md](https://github.com/albalaeff/Everest-Game/blob/main/docs/workflow.md): how work goes from an issue to a merge, in full.
+- [docs/conventions.md](https://github.com/albalaeff/Everest-Game/blob/main/docs/conventions.md): the Git workflow, modules, tests and the definition of done.
+- [docs/guidelines.md](https://github.com/albalaeff/Everest-Game/blob/main/docs/guidelines.md): the design guidelines every change to what the player sees, hears or touches follows ([Graphics, sound and interface](Graphics-Sound-Interface#design-guidelines)).
+- [docs/developer-setup.md](https://github.com/albalaeff/Everest-Game/blob/main/docs/developer-setup.md): a new machine, from scratch.
+- [README → Agents](https://github.com/albalaeff/Everest-Game/blob/main/README.md#agents): running the agent manager, and the wiki with no manager.

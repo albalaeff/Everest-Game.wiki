@@ -31,4 +31,4 @@ A simulator-trainer for climbing Everest by the South route, from Nepal. The aim
 - **Consequences come late.** A decision often shows its cost hours later, as in reality.
 - **Respect for the dead.** You always play a fictional climber in a real situation, never a real person who died.
 
-Source: [spec.md → Concept and requirements](https://github.com/albalaeff/Everest-Game/blob/develop/spec.md#concept-and-requirements), [Gameplay](https://github.com/albalaeff/Everest-Game/blob/develop/spec.md#gameplay).
+Source: [spec.md → Concept and requirements](https://github.com/albalaeff/Everest-Game/blob/main/spec.md#concept-and-requirements), [Gameplay](https://github.com/albalaeff/Everest-Game/blob/main/spec.md#gameplay).

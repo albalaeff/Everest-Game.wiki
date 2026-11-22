@@ -80,6 +80,6 @@ No source in the library answers these. They wait for the doctor's review ([#93]
 
 ## In the repository
 
-- [content/library.json](https://github.com/albalaeff/Everest-Game/blob/develop/content/library.json): the library.
-- [content/facts/medicine.json](https://github.com/albalaeff/Everest-Game/blob/develop/content/facts/medicine.json): the records. The game reads every file in `content/facts/`.
-- [docs/conventions/knowledge-base.md → The medical library](https://github.com/albalaeff/Everest-Game/blob/develop/docs/conventions/knowledge-base.md#the-medical-library): the rules.
+- [content/library.json](https://github.com/albalaeff/Everest-Game/blob/main/content/library.json): the library.
+- [content/facts/medicine.json](https://github.com/albalaeff/Everest-Game/blob/main/content/facts/medicine.json): the records. The game reads every file in `content/facts/`.
+- [docs/conventions/knowledge-base.md → The medical library](https://github.com/albalaeff/Everest-Game/blob/main/docs/conventions/knowledge-base.md#the-medical-library): the rules.

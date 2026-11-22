@@ -25,5 +25,5 @@
 **Links**
 - [Latest build](https://albalaeff.github.io/Everest-Game/)
 - [Project board](https://github.com/users/albalaeff/projects/2)
-- [spec.md](https://github.com/albalaeff/Everest-Game/blob/develop/spec.md)
-- [todo.md](https://github.com/albalaeff/Everest-Game/blob/develop/todo.md)
+- [spec.md](https://github.com/albalaeff/Everest-Game/blob/main/spec.md)
+- [todo.md](https://github.com/albalaeff/Everest-Game/blob/main/todo.md)
