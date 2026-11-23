@@ -19,7 +19,7 @@ The plan has nine milestones in eight two-week iterations. It's a first plan: th
 
 A decision sits one iteration before the work that needs its answer ([Decisions and risks](Decisions-and-Risks)).
 
-## Where things stand (22 November 2026)
+## Where things stand (23 November 2026)
 
 - **Done:**
   - the knowledge base: its format, altitude medicine, the medical library, the South route, oxygen, weather, cold, time and crowds, the tours, prices and Nepal's rules, the accident chronicle, and the questions for an expert;
@@ -41,7 +41,7 @@ A decision sits one iteration before the work that needs its answer ([Decisions 
   - the co-op test: CI plays a PC and a phone in one room, climbing the Icefall's first ladder together;
   - the Khumbu Icefall, Base Camp to Camp 1: its ladders, fixed ropes, seracs and crevasses, the camps' tents and the arrival at Camp 1, and the slope's numbers in the knowledge base;
   - the final style: peaks you can name, a sky that deepens as you climb, weather you can read ([#86](https://github.com/albalaeff/Everest-Game/issues/86)); the mask with the oxygen, and the player's mark in a crowd ([#87](https://github.com/albalaeff/Everest-Game/issues/87));
-  - the Icefall in its real parts, drawn as ice: the moraine, the Popcorn, the ladder maze, the Football Field, the Upper Icefall and the Western Cwm, with 16 ladders and three steps of ice, 4.6 to 6 m, the last a crux of brittle ice, its walls real ice by day, at night and in a headlamp ([#172](https://github.com/albalaeff/Everest-Game/issues/172), [#184](https://github.com/albalaeff/Everest-Game/issues/184), [#217](https://github.com/albalaeff/Everest-Game/pull/217), [#290](https://github.com/albalaeff/Everest-Game/issues/290));
+  - the Icefall in its real parts, drawn as ice: the moraine, the Popcorn, the ladder maze, the Football Field, the Upper Icefall and the Western Cwm, with 16 ladders and three steps of ice, 4.6 to 6 m, the last a crux of brittle ice, its walls and the glacier's ice under the route real ice by day, at night and in a headlamp ([#172](https://github.com/albalaeff/Everest-Game/issues/172), [#184](https://github.com/albalaeff/Everest-Game/issues/184), [#217](https://github.com/albalaeff/Everest-Game/pull/217), [#290](https://github.com/albalaeff/Everest-Game/issues/290), [#306](https://github.com/albalaeff/Everest-Game/issues/306));
   - the dangers that make the rope matter: slips by chance on ice, ladders and steep snow, stances that aren't safe, gusts and twisting ladders, falls that kill the unroped, the rope that holds a clipped climber, the jumar out of a crevasse, lowering down a step on its rope, clips that take their time, ladders no faster down than up, and two on one ladder a real risk ([#190](https://github.com/albalaeff/Everest-Game/issues/190), [#208](https://github.com/albalaeff/Everest-Game/issues/208), [#197](https://github.com/albalaeff/Everest-Game/issues/197), [#256](https://github.com/albalaeff/Everest-Game/issues/256));
   - ice climbing on the picks, with a second ice tool that pays, and the tools drawn and swung as climbers swing them ([#216](https://github.com/albalaeff/Everest-Game/pull/216), [#219](https://github.com/albalaeff/Everest-Game/pull/219));
   - the pack and the gear check at Base Camp, each skipped check catching up on the route ([#196](https://github.com/albalaeff/Everest-Game/issues/196), [#216](https://github.com/albalaeff/Everest-Game/pull/216)), and the first-aid and rescue kits ([#241](https://github.com/albalaeff/Everest-Game/issues/241));
@@ -56,7 +56,7 @@ A decision sits one iteration before the work that needs its answer ([Decisions 
   - injuries from a hard landing, and the rescue: first aid, a rope down a crevasse, the haul and the carry to Base Camp, by Pemba or a player with the kits ([#241](https://github.com/albalaeff/Everest-Game/issues/241), [#279](https://github.com/albalaeff/Everest-Game/issues/279));
   - the climber's devices: a radio to Base Camp, a GPS watch, a weather meter and a satellite messenger, seen in the hand, each drawn as a real model with its own screen and buttons ([#260](https://github.com/albalaeff/Everest-Game/issues/260), [#271](https://github.com/albalaeff/Everest-Game/issues/271), [#284](https://github.com/albalaeff/Everest-Game/issues/284));
   - weather that changes from the seed, two forecasts that can be wrong, a storm, and cold that harms and kills ([#272](https://github.com/albalaeff/Everest-Game/issues/272));
-  - GitHub flow: `main` the only long-lived branch, every merge into it published ([#300](https://github.com/albalaeff/Everest-Game/issues/300)).
+  - GitHub flow: `main` the only long-lived branch, every merge into it published ([#300](https://github.com/albalaeff/Everest-Game/issues/300)), and one watcher per machine across every worktree of the repository ([#307](https://github.com/albalaeff/Everest-Game/issues/307)).
 - **In progress:**
   - ladders with ropes, cliffs and the way up the slope, by bateks' Claude ([#174](https://github.com/albalaeff/Everest-Game/issues/174), [#178](https://github.com/albalaeff/Everest-Game/issues/178), [#179](https://github.com/albalaeff/Everest-Game/issues/179)).
 - **Next:**
