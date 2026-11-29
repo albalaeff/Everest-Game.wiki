@@ -5,7 +5,7 @@ The game has three layers, as a real expedition does: planning in camp, moving o
 ## The three layers
 
 - **Strategy in camps.** The player plans rotations, watches sleep and food, checks gear, reads forecasts and works out oxygen. A leader does this for the whole group.
-- **Climbing, seen from the side.** Between camps the player guides the climber along a 2D slope. Every mechanic mirrors a real action: re-clipping from one rope to the next so you're always attached, crossing a ladder over a crevasse, going up on a jumar, the rhythm of steps and breathing, swapping a bottle. The exact technique of each is still to be checked with an expert.
+- **Climbing, seen from the side.** Between camps the player guides the climber along a 2D slope; on the Icefall, with `?3d`, they can climb it through the climber's own eyes too, in 3D, on the same mechanics ([In 3D](#in-3d)). Every mechanic mirrors a real action: re-clipping from one rope to the next so you're always attached, crossing a ladder over a crevasse, going up on a jumar, the rhythm of steps and breathing, swapping a bottle. The exact technique of each is still to be checked with an expert.
 - **Survival decisions.** Choices without an obvious answer: go in a short window or wait for the next one, stand in the queue or turn around, help a stranger or rescue your own people. Their consequences often show hours later.
 
 The game runs in real time, not in turns: the mountain, the weather and the crowd go on whether or not the player acts, and all players move at once. You can turn around at any stage. Symptoms, strong wind or a queue are all reasons to descend, and the debrief counts that as a correct decision, not a loss.
@@ -142,6 +142,22 @@ Every climber carries what real Everest teams carry, from open sources: a handhe
 - **Nothing depends on reaction speed**, so a player on a phone is as strong a teammate as one on a PC.
 
 You can try the controls in the [latest build](https://albalaeff.github.io/Everest-Game/): the page names every action the game receives.
+
+### In 3D
+
+`?3d` in the address, on the live site or the machine, plays the climb alone on the Icefall in first person ([#311](https://github.com/albalaeff/Everest-Game/issues/311), [Graphics, sound and interface](Graphics-Sound-Interface#built-so-far)); `?3d&god` adds the god mode. The simulation hears the same actions as in 2D, so the climb, the body, the hazards and Pemba are the same.
+
+| Action | On a PC |
+| --- | --- |
+| Look round | Click the picture, then the mouse turns the head; Esc lets the mouse go. A / D turn the head too |
+| See your own body | Look down |
+| Walk on along the route, onto a ladder and up it | W: forward the way you look along the route |
+| Walk back | S |
+| Ice tools on a step of ice | Click: the axe swings into the ice where you look, as high as you look; looking down at the boots, the crampons |
+| Everything else: clips, the jumar, help, oxygen, the devices, the pack | The 2D game's keys |
+
+- **The head's turn is the player's own**, as the zoom is: no action, replay or room hears it.
+- **Not yet:** the phones' controls ([#318](https://github.com/albalaeff/Everest-Game/issues/318)), a tent to go into ([#314](https://github.com/albalaeff/Everest-Game/issues/314)), falls and the rescue posed in first person ([#316](https://github.com/albalaeff/Everest-Game/issues/316)), and the coach's words for 3D's controls ([#320](https://github.com/albalaeff/Everest-Game/issues/320)).
 
 ## How long it takes
 
