@@ -34,8 +34,9 @@ Each of Claude's milestone comments (the plan, the PR, CI's result, the closing)
 
 - The checks pass:
   - the workflow's: `uv run ruff check`, `uv run ruff format --check`, `uv run mypy scripts`, `uv run pytest`;
-  - the game's: `npm run lint`, `npm run format:check`, `npm run typecheck`, `npm test`, `npm run e2e`.
-- It works on a PC and on a phone, wherever it shows on screen.
+  - the game's: `npm run lint`, `npm run format:check`, `npm run typecheck`, `npm test`, `npm run e2e`: the 3D game's stories on a PC, the only ones CI runs since the game is made in 3D; `npm run e2e:2d` runs the 2D game's, on a PC and the phones, for a change to what both games share.
+- It works on a PC, and on a phone in the 2D game, wherever it shows on screen.
+- A change to the 3D picture's cost states its frame time on the test laptop in the PR, before and after ([Technical architecture](Technical-Architecture#the-game-in-3d)).
 - Nothing is left unwired.
 - CI is green on the PR, and the PR is merged into `main`.
 
@@ -44,6 +45,10 @@ Each of Claude's milestone comments (the plan, the PR, CI's result, the closing)
 `scripts/agent_manager.py` watches GitHub every two minutes and starts one agent per issue that needs doing, at most three at a time, each in its own git worktree. It merges a PR whose CI is green by itself. An issue blocked by `after:<n>` waits; one held for a person waits for their answer. An agent waiting on CI wakes when CI finishes, a rerun on the same commit too ([#160](https://github.com/albalaeff/Everest-Game/issues/160)).
 
 **One watcher per machine.** While the manager runs, a Claude Code session, in VS Code or the Claude app, doesn't watch or take issues: its watcher ends at once, saying so, so the two never start the same issue. A second session beside one that watches takes none either. That holds in every worktree of the repository, such as the one of its own the Claude app gives each session: the watcher's, the manager's and the wiki run's locks are in the main checkout's `.agent-runs/`, which every worktree finds, and each says where its holder runs, so `handoffs` in one worktree names the folder of the session watching in another ([#307](https://github.com/albalaeff/Everest-Game/issues/307)).
+
+**A browser for the game** ([#323](https://github.com/albalaeff/Everest-Game/issues/323)). The manager's agents have Chrome DevTools, the `chrome-devtools` server of `.claude/agent-mcp.json`, theirs alone: a headless Chrome at 1920×1080 with WebGL on the test laptop's Intel UHD, which opens only this machine's pages, so it reads no site an agent may not fetch. An agent on a 3D issue opens the game with `?3d&god`, runs `scripts/frame-times.js` in it before and after its change, and states both in its PR. Two browsers at once would spoil each other's frame times, so agents take turns on the graphics card: a tool call waits for `gpu.lock` in the main checkout's `.agent-runs/`, 10 minutes at most, and five minutes after its last call the server closes its Chrome and lets go.
+
+**Dependabot's PRs** ([#382](https://github.com/albalaeff/Everest-Game/pull/382)) are others' to `status`, so no agent takes them: every Monday one grouped PR per kind of dependency, and one as soon as an advisory has a fix, each merged by CI's `dependabot` job once the rest of CI is green, as albalaeff chose; one that bumps the workflows' actions waits for a person.
 
 An agent's conversation is compacted at a quarter of its window, about 240K tokens, so a long run costs less. An agent that reads more than that to begin reads it all again after each compaction, until Claude Code stops it. The manager then puts `compact:50` on its issue, or `compact:100` after a run at 50%, and starts the next agent there; at 100% its log says to split the issue ([#152](https://github.com/albalaeff/Everest-Game/issues/152)).
 
