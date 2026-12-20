@@ -2,6 +2,13 @@
 
 What each pull request merged into `main`, `develop` until [#300](https://github.com/albalaeff/Everest-Game/issues/300), changed in the game and the project, newest first. Chores and releases aren't listed; Dependabot's bumps get a line each. The wiki agent adds the lines as it brings the wiki up to date ([How we work](How-We-Work#the-wiki)).
 
+## 20 December 2026
+
+- [#562](https://github.com/albalaeff/Everest-Game/pull/562) — Pemba plants his support boot more firmly through turns and stops, with smoother crouch and ladder steps. His pace is unchanged.
+- [#563](https://github.com/albalaeff/Everest-Game/pull/563) — Before starting a rescue haul, Pemba checks for active falling-ice warnings across the approach. A haul already underway continues.
+- [#564](https://github.com/albalaeff/Everest-Game/pull/564) and [#565](https://github.com/albalaeff/Everest-Game/pull/565) — During assisted ice climbing, the HUD and Pemba’s subtitles warn of falling or cracking ice without asking for a turn the player cannot make. English and Russian; cue timing unchanged.
+- [#566](https://github.com/albalaeff/Everest-Game/pull/566) — The Godot debrief says “Climb assessment” in English and “Оценка восхождения” in Russian. The assessment and saves are unchanged.
+
 ## 9 December 2026
 
 - [#392](https://github.com/albalaeff/Everest-Game/pull/392) **Ropes in 3D stay on the route: none flies across the map** ([#391](https://github.com/albalaeff/Everest-Game/issues/391)). The fixed ropes flew across the Icefall as long straight lines that never stopped moving: the rope up the maze's serac wall was torn before the climb began, its points up to 116 m from where they belong, and the ropes up the other walls tore when a hand pulled them. A piece lying at a wall's foot or hanging in front of it was taken for one cut into the ice under the lip metres above, and bent round that edge (`RopeGround.lip`); now a piece goes round an edge only within its own length of it. Should a rope ever tear, `SoftRope` lays it back where it last lay whole. All 27 of the route's lines stay whole, pulled about by a hand ([Graphics, sound and interface](Graphics-Sound-Interface#built-so-far)).
