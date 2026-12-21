@@ -1,5 +1,15 @@
 # Gameplay and controls
 
+## Windows quick start
+
+1. Download [Everest-Windows.zip](https://github.com/albalaeff/Everest-Game/releases/latest/download/Everest-Windows.zip) from the official GitHub release. Extract the ZIP and run `Everest.exe`.
+2. Choose **Climb**, complete the climber questionnaire, review your pack, then choose **Set off**. There is no separate gear checklist.
+3. Use a keyboard and mouse for climbing. A gamepad works in menus and can open Pause, but does not control the climb.
+
+The current Godot Windows build is first-person and solo, focused on the Khumbu Icefall between Base Camp and Camp 1. The shared room server is retained for planned Godot co-op, which is not playable in this release.
+
+> **Historical material below:** This earlier design and prototype record includes browser, 2D, phone and room instructions. Those versions are retired. For the current release, follow the Windows quick start above.
+
 The game has three layers, as a real expedition does: planning in camp, moving on the slope, and deciding under pressure. The real six to eight weeks are compressed into about an hour. Waiting days are skipped, and summit day gets the most detail.
 
 ## The three layers
