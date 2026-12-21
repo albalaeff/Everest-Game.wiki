@@ -2,12 +2,23 @@
 
 What each pull request merged into `main`, `develop` until [#300](https://github.com/albalaeff/Everest-Game/issues/300), changed in the game and the project, newest first. Chores and releases aren't listed; Dependabot's bumps get a line each. The wiki agent adds the lines as it brings the wiki up to date ([How we work](How-We-Work#the-wiki)).
 
+## 21 December 2026
+
+- During assisted ice climbing, the coach and Pemba’s subtitles warn that wind can knock the climber off balance, rather than asking players to stop while footwork continues. Manual/off-ice wording is unchanged. [#580](https://github.com/albalaeff/Everest-Game/pull/580), [#581](https://github.com/albalaeff/Everest-Game/pull/581).
+- Settings now shows Select on the Graphics row; Graphics updates the resolution readout when the viewport resizes. [#582](https://github.com/albalaeff/Everest-Game/pull/582), [#583](https://github.com/albalaeff/Everest-Game/pull/583).
+- On main, Graphics labels unmatched quality presets as Custom. Preset values and defaults are unchanged. [#584](https://github.com/albalaeff/Everest-Game/pull/584).
+- At this update, the latest [published Windows build](https://github.com/albalaeff/Everest-Game/releases/tag/windows-32cf893) is `windows-32cf893`; it does not yet include #584.
+
 ## 20 December 2026
 
 - [#562](https://github.com/albalaeff/Everest-Game/pull/562) — Pemba plants his support boot more firmly through turns and stops, with smoother crouch and ladder steps. His pace is unchanged.
 - [#563](https://github.com/albalaeff/Everest-Game/pull/563) — Before starting a rescue haul, Pemba checks for active falling-ice warnings across the approach. A haul already underway continues.
 - [#564](https://github.com/albalaeff/Everest-Game/pull/564) and [#565](https://github.com/albalaeff/Everest-Game/pull/565) — During assisted ice climbing, the HUD and Pemba’s subtitles warn of falling or cracking ice without asking for a turn the player cannot make. English and Russian; cue timing unchanged.
 - [#566](https://github.com/albalaeff/Everest-Game/pull/566) — The Godot debrief says “Climb assessment” in English and “Оценка восхождения” in Russian. The assessment and saves are unchanged.
+- The first-ladder coach explains how to return to the trail when the approach rope is still selected. Pemba’s rung sounds follow his own movement, including when the player waits. [#567](https://github.com/albalaeff/Everest-Game/pull/567), [#570](https://github.com/albalaeff/Everest-Game/pull/570).
+- A new climb goes from the questionnaire to the pack and directly to Set off. The gear checklist is gone; new climbs use prepared gear without adding supplies, and existing expeditions retain their kit. If Set off cannot save, the game returns to the pack with retry and back options. [#572](https://github.com/albalaeff/Everest-Game/pull/572), [#578](https://github.com/albalaeff/Everest-Game/pull/578).
+- Long questionnaire advice scrolls without taking focus from the questions. On multiple-answer questions, the footer explains how to tick an answer or reach Next without selecting one. [#574](https://github.com/albalaeff/Everest-Game/pull/574), [#577](https://github.com/albalaeff/Everest-Game/pull/577).
+- The live backpack stops taking input as it closes, shows Use only for usable items, and shows all four directions for navigation. [#571](https://github.com/albalaeff/Everest-Game/pull/571), [#576](https://github.com/albalaeff/Everest-Game/pull/576), [#579](https://github.com/albalaeff/Everest-Game/pull/579).
 
 ## 9 December 2026
 
