@@ -11,7 +11,9 @@ What each pull request merged into `main`, `develop` until [#300](https://github
 - The self-check shows how to close it. Holding Esc no longer quits the game after the self-check or backpack closes, and Pause explains that climbing needs keyboard and mouse. [#586](https://github.com/albalaeff/Everest-Game/pull/586), [#588](https://github.com/albalaeff/Everest-Game/pull/588), [#589](https://github.com/albalaeff/Everest-Game/pull/589).
 - The first-ladder coach shows the next anchor prompt as soon as the manual rope transfer is available and clears it after the transfer. [#587](https://github.com/albalaeff/Everest-Game/pull/587).
 - The tent shows **Do** only for available chores, while an active chore can still be canceled. [#590](https://github.com/albalaeff/Everest-Game/pull/590).
-- At this update, the latest [published Windows build](https://github.com/albalaeff/Everest-Game/releases/tag/windows-b6d602f) is `windows-b6d602f`, which includes the changes above. The repository’s `main` branch is newer.
+- The wide-ladder repair card and marker remain visible when Pemba returns to help haul. His voice cues keep their timing. [#593](https://github.com/albalaeff/Everest-Game/pull/593).
+- The Tab self-check lists recorded fall injuries and affected limbs alongside symptoms, even when there are no other symptoms. Treatment and saves are unchanged. [#594](https://github.com/albalaeff/Everest-Game/pull/594).
+- At this update, the latest [published Windows build](https://github.com/albalaeff/Everest-Game/releases/tag/windows-29c8ddb) is `windows-29c8ddb`, which includes the changes above. The repository's `main` branch is newer.
 
 ## 20 December 2026
 
