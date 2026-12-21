@@ -14,6 +14,8 @@ What each pull request merged into `main`, `develop` until [#300](https://github
 - The wide-ladder repair card and marker remain visible when Pemba returns to help haul. His voice cues keep their timing. [#593](https://github.com/albalaeff/Everest-Game/pull/593).
 - The Tab self-check lists recorded fall injuries and affected limbs alongside symptoms, even when there are no other symptoms. Treatment and saves are unchanged. [#594](https://github.com/albalaeff/Everest-Game/pull/594).
 - At this update, the latest [published Windows build](https://github.com/albalaeff/Everest-Game/releases/tag/windows-29c8ddb) is `windows-29c8ddb`, which includes the changes above. The repository's `main` branch is newer.
+- Kathmandu is now playable in Windows Godot: arrive at the airport, clear the passport checkpoint, drive a 4×4, and shop for supplies for the next climb. The first airport gate-to-bridge stretch has a road grade, and Durbar Square has a shrine. [#601](https://github.com/albalaeff/Everest-Game/pull/601), [Kathmandu guide](https://github.com/albalaeff/Everest-Game/blob/main/godot/KATHMANDU.md).
+- The Kathmandu guide corrects the attribution for the adapted Copernicus terrain data. [#602](https://github.com/albalaeff/Everest-Game/pull/602).
 
 ## 20 December 2026
 
