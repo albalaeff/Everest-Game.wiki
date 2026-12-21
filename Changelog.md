@@ -7,7 +7,11 @@ What each pull request merged into `main`, `develop` until [#300](https://github
 - During assisted ice climbing, the coach and Pemba’s subtitles warn that wind can knock the climber off balance, rather than asking players to stop while footwork continues. Manual/off-ice wording is unchanged. [#580](https://github.com/albalaeff/Everest-Game/pull/580), [#581](https://github.com/albalaeff/Everest-Game/pull/581).
 - Settings now shows Select on the Graphics row; Graphics updates the resolution readout when the viewport resizes. [#582](https://github.com/albalaeff/Everest-Game/pull/582), [#583](https://github.com/albalaeff/Everest-Game/pull/583).
 - On main, Graphics labels unmatched quality presets as Custom. Preset values and defaults are unchanged. [#584](https://github.com/albalaeff/Everest-Game/pull/584).
-- At this update, the latest [published Windows build](https://github.com/albalaeff/Everest-Game/releases/tag/windows-32cf893) is `windows-32cf893`; it does not yet include #584.
+- The debrief says **Close report** after death or evacuation and keeps **Continue** after an arrival. [#585](https://github.com/albalaeff/Everest-Game/pull/585).
+- The self-check shows how to close it. Holding Esc no longer quits the game after the self-check or backpack closes, and Pause explains that climbing needs keyboard and mouse. [#586](https://github.com/albalaeff/Everest-Game/pull/586), [#588](https://github.com/albalaeff/Everest-Game/pull/588), [#589](https://github.com/albalaeff/Everest-Game/pull/589).
+- The first-ladder coach shows the next anchor prompt as soon as the manual rope transfer is available and clears it after the transfer. [#587](https://github.com/albalaeff/Everest-Game/pull/587).
+- The tent shows **Do** only for available chores, while an active chore can still be canceled. [#590](https://github.com/albalaeff/Everest-Game/pull/590).
+- At this update, the latest [published Windows build](https://github.com/albalaeff/Everest-Game/releases/tag/windows-b6d602f) is `windows-b6d602f`, which includes the changes above. The repository’s `main` branch is newer.
 
 ## 20 December 2026
 
