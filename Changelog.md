@@ -2,8 +2,19 @@
 
 What each pull request merged into `main`, `develop` until [#300](https://github.com/albalaeff/Everest-Game/issues/300), changed in the game and the project, newest first. Chores and releases aren't listed; Dependabot's bumps get a line each. The wiki agent adds the lines as it brings the wiki up to date ([How we work](How-We-Work#the-wiki)).
 
+## 22 December 2026
+
+- A Newar courtyard near Asan adds carved timber details and a flush slate-to-brick paving join. The walking route and floor collision are unchanged. [#635](https://github.com/albalaeff/Everest-Game/pull/635).
+- The southeast pagoda in Durbar Square has a closed carved timber screen. The plaza route and collision are unchanged. [#631](https://github.com/albalaeff/Everest-Game/pull/631).
+- The expedition 4×4 has a more detailed exterior and right-hand cockpit. This art update does not change its handling. [#628](https://github.com/albalaeff/Everest-Game/pull/628).
+- Kathmandu pauses normal play and releases the mouse when the window loses focus. It also releases the mouse when leaving the scene or closing the window. [#619](https://github.com/albalaeff/Everest-Game/pull/619).
+- The 4×4 steers more gradually at speed and straightens more readily after steering corrections. It retains full steering lock while parking; extra handbrake slide applies on low-grip forward turns. [#613](https://github.com/albalaeff/Everest-Game/pull/613).
+- These changes are included in [Windows build `windows-cb11d0c`](https://github.com/albalaeff/Everest-Game/releases/tag/windows-cb11d0c). Hosted checks verified specific routes and interactions, not frame rate on player hardware.
+
 ## 21 December 2026
 
+- Three Asan market storefronts now read as separate textile, brassware and grain shops instead of one shuttered frontage. Routes and collision are unchanged. [#612](https://github.com/albalaeff/Everest-Game/pull/612).
+- The first block along the airport approach has ten individually shaped trees, based on camphor, jacaranda and silky oak. [#611](https://github.com/albalaeff/Everest-Game/pull/611).
 - During assisted ice climbing, the coach and Pemba’s subtitles warn that wind can knock the climber off balance, rather than asking players to stop while footwork continues. Manual/off-ice wording is unchanged. [#580](https://github.com/albalaeff/Everest-Game/pull/580), [#581](https://github.com/albalaeff/Everest-Game/pull/581).
 - Settings now shows Select on the Graphics row; Graphics updates the resolution readout when the viewport resizes. [#582](https://github.com/albalaeff/Everest-Game/pull/582), [#583](https://github.com/albalaeff/Everest-Game/pull/583).
 - On main, Graphics labels unmatched quality presets as Custom. Preset values and defaults are unchanged. [#584](https://github.com/albalaeff/Everest-Game/pull/584).
